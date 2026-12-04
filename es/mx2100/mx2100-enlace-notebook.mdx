@@ -5,7 +5,7 @@ keywords: ["USB", "enlace", "streaming"]
 tags: ["consolas portátiles", "exteriores", "MX2100"]
 ---
 
-## Caso 1: Móvil remoto en tiempo real
+## Caso 1: Transmisión full-duplex con mínimo retardo 
 
 <img
   src="/images/mx2100/mx2100-enlace-bluetooth.png"
@@ -17,40 +17,40 @@ tags: ["consolas portátiles", "exteriores", "MX2100"]
 
 ### Sobre la transmisión
 
-- La comunicación con la radio se establece desde una **laptop conectada por USB** a la MX2100.
-- Alternativamente, puede usarse una **tablet o smartphone conectado por Bluetooth**.
-- El dispositivo móvil utiliza una aplicación de comunicaciones, por ejemplo **Skype®** para comunicarse con los Estudios.
-- Las conexiones a celular por Bluetooth o línea terrestre pueden utilizarse como **respaldo** del enlace vía Internet.
+- La comunicación con los Estudios se establece desde una **laptop conectada por USB** a la MX2100.
+- La computadora utiliza una aplicación de comunicaciones VoIP (Linphone, Whatsapp, Zoom, y similares) para comunicarse con los Estudios.
+- Como **respaldo** al enlace vía Internet, se pueden usar las conexiones Bluetooth o línea terrestre.
 
 <Warning>
-  En Estudios, conviene que el operador **NO envíe múisica de fondo en el retorno**. \
-  Solo deben enviarse las voces.\
-  En aplicaciones como Skype® la comunicación es _half-duplex_, y la cortina podría provocar interrupciones en el audio del móvil.
+  En Estudios, conviene que el operador **NO envíe múisica de fondo en el retorno hacia MX2100**. <br />Solo deben enviarse las voces.<br />En aplicaciones VoIP la comunicación suele ser _half-duplex_ o tener mecanismos de atenuación por prioridad. La cortina podría provocar interrupciones en el audio del móvil.
 </Warning>
 
 <Note>
-  Si se usara Bluetooth para comunicarse con la radio en una situación de emergencia, el control **MIC-4/LIN/Bluetooth** debe permanecer cerrado para evitar un lazo.\
-  El retorno Bluetooth ingresa directamente a la mezcla de auriculares.
+  Si se usara Bluetooth para comunicarse con el Estudio en una situación de emergencia, mantener cerrada la perilla MIC-4/LIN/Bluetooth, para evitar que el audio Bluetooth (ahora retorno del Esstudio) se mezcla a PGM. 
+
+  **Bluetooh se mezcla siempre en auriculares**, con nivel fijo. El volumnen de Bluetoth se deberá ajustar desde el teléfono móvil.
+
+  Note que si desconecta USB, la perilla MIC-4/LIN/Bluetooth pasa a ser MIC-4.
 </Note>
 
 ### Sobre el retorno de Estudios
 
-- La mezcla generada en la consola se envía por USB a la laptop, que la transmite a los Estudios.
-- Desde la laptop, el retorno de Estudios ingresa por USB a la consola, directamente a la **mezcla de auriculares**.
-- La conexión de un micrófono en la entrada **MIC-3** produce la **conmutación del retorno USB** a la mezcla de auriculares.
+- La mezcla generada en la consola se envía por USB a la computadora, que la transmite a los Estudios.
+- La computadora recibe el retorno de Estudios, y lo envía por USB a la MX2100. 
+- Se debe **conectar un micrófono a la entrada MIC-3** para que el el retorno USB se envíe directamente al monitoreo en auriculares.
+- El nivel de retorno USB en auriculares en MX2100 es fijo. Para ajustarlo, cambiar el nivel desde la computadora. 
 - En auriculares, el operador escucha tanto el retorno de Estudios como la mezcla de programa (**MIC-1, MIC-2, MIC-3**).
 
 <Danger>
-  En una comunicación bidireccional con Estudios vía Internet, un micrófono debe conectarse **SIEMPRE a la entrada MIC-3**. Esto asegura que el retorno USB se derive a los auriculares.\
-  Si no se conecta un micrófono a MIC-3:
+  En una comunicación bidireccional con Estudios vía Internet, se debe conectar **SIEMPRE la entrada MIC-3**. Esto asegura que el retorno USB se derive a los auriculares.<br />Si no se conecta un micrófono a MIC-3:
 
   - No se escuchará el retorno de Estudios.
-  - La señal USB en el control _MIC-3/USB_ no puede usarse, porque enviaría al aire el retorno de Estudios.
+  - La señal USB en el control _MIC-3/USB_ no puede usarse, porque enviaría al aire el retorno de Estudios (lazo de realimentacion).
 </Danger>
 
 ---
 
-## Caso 2: Comunicación unidireccional de alta calidad
+## Caso 2: Transmisión unidireccional de alta calidad
 
 El diagrama muestra un escenario donde la consola portátil opera como **estudio remoto**, transmitiendo hacia Estudios mediante un **streaming de audio de alta calidad**.
 
@@ -64,17 +64,17 @@ El diagrama muestra un escenario donde la consola portátil opera como **estudio
 
 ### Sobre la transmisión
 
-- La consola se conecta por **USB a una laptop con acceso a Internet**.
-- La comunicación con el Estudio se establece desde la Netbook:
+- La consola se conecta por **USB a una computadora con acceso a Internet**.
+- La comunicación con el Estudio se establece desde la computadora:
   - Usando **Solidyne Audicom®** para generar el streaming.
-  - O cualquier otro software de codificación compatible.
+  - O cualquier otro software de streaming compatible.
 
   <Note>
-    Skype® u otras apps de VoIP no aplican en este caso, dado que solo sirve para voz, mientras que aquí se requiere transmitir \*\*audio estéreo \*\*de alta calidad.
+    Las aplicaciones de VoIP no aplican en este caso, dado que solo sirve para voz. En este escenario se requiere transmitir audio estéreo de alta calidad.
   </Note>
-- Como \*\*respaldo \*\*pueden usarse:
+- Como respaldo pueden usarse:
   - Un celular cableado.
-  - O una línea fija conectada al RJ-11 de la consola.
+  - O una línea fija conectada al RJ11 de la consola.
 
 ### Sobre el retorno de Estudios
 
