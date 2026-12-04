@@ -37,26 +37,33 @@ El equipo se enciende pulsando el botón **ON**, ya sea que se encuentre conecta
 La señal de programa (**PGM**) se genera a partir de la suma de las fuentes: **MIC-1, MIC-2, MIC-3, MIC-4 (incorporado), LINE, Bluetooth y USB**.\
 Algunas entradas comparten controles y su disponibilidad depende de la forma de conexión de la consola.
 
-- La señal PGM se envía a la radio vía teléfono o computadora con Internet.
-- También está presente en el conector **BAL OUT** del panel trasero.
+- La señal PGM se envía al Estudio vía teléfono móvil, o usando computadora con Internet. También se dispone de una línea fija, aunque hoy es muy poco usada.
+- PGM también está presente en el conector **BAL OUT** del panel trasero.
 
-**Control MIC-3/USB**
+### **Control MIC-3/USB**
 
-Conmuta entre la entrada MIC-3, con micrófono conectado, o el computador conectado al USB (MIC-3 no conectado). 
+Maneja dos señales según la conexión de la consola: 
 
-Cuando MX2100 se usa conectada a una computadora para transmisión vía Internet, un micrófono **debe conectarse a MIC-3**. En esta condición, USB no entra a la mezcla PGM, pero se escucha en auriculares como retorno directo.
+- MIC-3 → si está conectada la entrada MIC-3
+- USB → si MIC-3 no está conectado. 
 
-**Control MIC-4/LIN/Bluetooth**
+Cuando MX2100 se usa conectada a una computadora para transmisión vía Internet, un micrófono **debe conectarse a MIC-3**. En esta condición, USB no entra a la mezcla PGM y se escucha en auriculares como retorno directo.
 
-Maneja la señal del mic incorporado, de la entrada de LINEA o del dispositivo Bluetooth; dependiendo de la condición de trabajo:
+### **Control MIC-4/LIN/Bluetooth**
 
-- Señal de MIC-4 disponible si **NO** se usa USB ni la entrada de línea.
-- Señal de LINE disponible solo cuando LIN-4 está conectada (anula MIC-4).
-- Retorno Bluetooth disponible en mezcla PGM solo cuando la consola está conectada por USB (escenario de transmisión desde la computadora externa).
+Maneja la señal del micrófono incorporado, de la entrada de LINEA o del dispositivo Bluetooth; dependiendo de la condición de trabajo:
+
+- Señal de MIC-4 → disponible si **NO** se conecta USB ni la entrada de línea.
+- Señal de LINE → disponible solo cuando LIN-4 está conectada (anula MIC-4).
+- Audio Bluetooth → disponible en mezcla PGM solo cuando la consola está conectada por USB (escenario de transmisión desde la computadora externa).
+
+<Note>
+  El audio de Bluetooth está siempre en la mezcla de auriculares. El nivel en auriculares se ajusta desde el teléfono.
+</Note>
 
 ## Auriculares
 
-La mezcla de auriculares varía según el modo de uso:
+Las señales presentes en la mezcla de auriculares varían según el modo de uso:
 
 - **(a) Comunicación telefónica (fija o Bluetooth):**
   - Mezcla PGM: MIC-1, MIC-2, MIC-3 y Line/MIC-4.
@@ -64,7 +71,7 @@ La mezcla de auriculares varía según el modo de uso:
   - Tono de ring en llamadas entrantes.
 - **(b) USB y computadora externa con streaming unidireccional:**
   - Mezcla PGM: MIC-1, MIC-2, USB y Bluetooth (usado para sacar al aire otro celular).
-  - Retorno desde USB (no se usa retorno desde Estudios por el retardo del streaming).
+  - Retorno desde USB (pero no se usa como retorno desde Estudios por el elevado retardo del streaming).
 - **(c) USB y computadora externa con enlace en tiempo real (VoIP):**
   - Mezcla PGM: MIC-1, MIC-2, MIC-3 y LINE.
   - Retorno USB (Estudios).
