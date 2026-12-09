@@ -1,51 +1,80 @@
 ---
 title: "Admicom: configurar emisora"
 description: "Configuración de la emisora y distribución de los bloques comerciles"
-keywords: ["comerciales", "tanda", "publicidad", "programación"]
-tags: ["Software", "Admicom", "audicom"]
+keywords:
+  - "comerciales"
+  - "tanda"
+  - "publicidad"
+  - "programación"
+tags:
+  - "Software"
+  - "Admicom"
+  - "audicom"
 ---
 
 ---
 
-Admicom permite gestionar la pauta comercial de una o varias emisoras en la versión **AUDICOM Multicast**.\
-Cada emisora cuenta con una configuración general que define los **minutos máximos de publicidad por hora** y la **grilla de distribución de bloques comerciales**.
+Admicom permite gestionar la pauta comercial de una o varias emisoras en la versión **AUDICOM Multicast**.<br />Cada emisora cuenta con una configuración general que define la **grilla de distribución de bloques comerciales** y límites de tiempo de publicidad permitidos por hora.
 
 Al abrir la aplicación, se muestra el escritorio de Admicom vacío. Desde los menús se accede a las diferentes opciones de configuración.
+
+<img
+  src="/images/audicom/Admicom14_configuracion.png"
+  alt="Admicom14 Configuracion"
+  title="Admicom14 Configuracion"
+  className="mx-auto"
+  style={{ width:"88%" }}
+/>
 
 ## Estación
 
 En esta sección se ingresan y modifican los datos de cada emisora. De forma predeterminada, aparece una única estación llamada **DEMO**.
+
+<img
+  src="/images/audicom/Admicom14_configuracion_Emisora.png"
+  alt="Admicom14 Configuracion Emisora"
+  title="Admicom14 Configuracion Emisora"
+  className="mx-auto"
+  style={{ width:"64%" }}
+/>
 
 <AccordionGroup>
   <Accordion title="Datos principales">
     - **Código**: Identificación o abreviación de hasta 10 caracteres (ejemplo: `AM1030`).
     - **Nombre**: Nombre de la emisora (ejemplo: _Radio América_).
     - **Tiempo máximo de tanda**: Límite de minutos de publicidad por hora. Nunca se supera este valor; los avisos excedentes son rechazados según prioridad.
-    - **Path de salida**: Carpeta donde se generan los archivos `.log` de la pauta comercial.
-    - **Path de audio**: Carpeta donde se almacenan los audios de anuncios.
-    - **Imagen**: Logotipo o símbolo que se muestra en los reportes.
+    - **LOG directorio**: Carpeta donde se generan los archivos `.log` de la pauta comercial.
+    - **Audio directorio**: Carpeta donde se almacenan los audios de anuncios.
+    - **AIR diretorio:** Carpeta donde se almacenan los logs de registro de emisión.
+    - **Logo**: Logotipo o símbolo que se muestra en los reportes.
   </Accordion>
+
   <Accordion title="Controles">
-    - **Buscar**: Localiza una emisora existente.
-    - **Modificar**: Cambia los datos de la emisora actual.
     - **Nuevo**: Crea una nueva emisora.
     - **Eliminar**: Borra la emisora seleccionada.
+    - **Save**: Guarda los cambios.
   </Accordion>
 </AccordionGroup>
 
 <Note>
-  Para eliminar una emisora es necesario borrar primero todos los avisos y tandas asociados.\
-  Un método rápido es vaciar un día y luego usar **Copiar día** para replicar la configuración vacía al resto de la semana.
+  Para eliminar una emisora es necesario borrar primero todos los avisos y tandas asociados.<br />Un método rápido es vaciar un día y luego usar **Copiar día** para replicar la configuración vacía al resto de la semana.
 </Note>
 
 ## Tanda comercial
 
 Permite definir la **distribución de tandas comerciales** para cada emisora y cada día de la semana.
 
+<img
+  src="/images/audicom/Admicom14_configuracion_Tanda.png"
+  alt="Admicom14 Configuracion Tanda"
+  title="Admicom14 Configuracion Tanda"
+  className="mx-auto"
+  style={{ width:"72%" }}
+/>
+
 - **Estación**: Selecciona la emisora.
 - **Día de la semana**: Define el día a modificar.
-- **Copiar Est.**: Copia la grilla desde otra emisora.
-- **Copiar día**: Duplica la distribución de un día hacia otros de la semana.
+- **Copiar Batch**: Copia la distribución de tandas actual. 
 
 ### Definición de tandas
 
@@ -59,7 +88,7 @@ Permite definir la **distribución de tandas comerciales** para cada emisora y c
 
 Aquí se definen los horarios de los programas de la emisora seleccionada.
 
-- **Programa**: Código y nombre (debe estar creado previamente en _Configuración -\> Programa_).
+- **Programa**: Código y nombre (debe estar creado previamente en _Configuración -> Programa_).
 - **Hora Comienzo / Hora Fin**: Rango horario del programa.
 - Los avisos pautados se insertan automáticamente en este bloque.
 
@@ -78,6 +107,5 @@ Aquí se registran los programas o segmentos en la base de datos de Admicom, ind
 - **Nombre**: Nombre completo del programa.
 
 <Note>
-  Los horarios de inicio y fin se configuran desde **Configuración -\> Tanda comercial**.\
-  Si un programa cambia de día u horario, los avisos asociados se reprograman automáticamente.
+  Los horarios de inicio y fin se configuran desde **Configuración -> Tanda comercial**.<br />Si un programa cambia de día u horario, los avisos asociados se reprograman automáticamente.
 </Note>

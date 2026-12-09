@@ -16,7 +16,16 @@ Esta sección permite **ingresar Fichas de Cliente**, **definir la programación
 
 ## Ficha del Cliente
 
-Accede a **Programación campaña → Cliente** para registrar un cliente en la base de datos de Admicom.\
+Accede a **Programación campaña → Cliente** para registrar un cliente en la base de datos de Admicom.
+
+<img
+  src="/images/audicom/Admicom14_campaña_cliente.png"
+  alt="Admicom14 Campaña Cliente"
+  title="Admicom14 Campaña Cliente"
+  className="mx-auto"
+  style={{ width:"96%" }}
+/>
+
 Cada cliente se asocia a una **Categoría**, y **esa categoría define la prioridad de emisión** de todos sus avisos. Esta prioridad se utiliza cuando:
 
 - Varios comerciales del **mismo rubro** compiten por una tanda que **no acepta rubros repetidos**.
@@ -29,6 +38,14 @@ Completa la ficha y pulsa **Guardar** para confirmar.
 ## Comercial (pautado de la campaña)
 
 El núcleo de Admicom está en **Programación Campaña → Comercial**. Aquí defines **qué se emite, cuándo y cómo**.
+
+<img
+  src="/images/audicom/Admicom14_campaña_comercial.png"
+  alt="Admicom14 Campaña Comercial"
+  title="Admicom14 Campaña Comercial"
+  className="mx-auto"
+  style={{ width:"97%" }}
+/>
 
 ### Datos principales
 
@@ -193,10 +210,18 @@ Algunas instrucciones de AUDICOM pueden programarse como si fueran avisos comerc
 ## Generar Tanda
 (Programación Campaña -> Generar Tanda) Desde aquí se generan los archivos de programación comercial que utiliza la terminal de Aire AUDICOM para construir la grilla integrada en CyberPlay (tandas + música + eventos en vivo).
 
+<img
+  src="/images/audicom/Admicom14_campaña_generar_tanda.png"
+  alt="Admicom14 Campaña Generar Tanda"
+  title="Admicom14 Campaña Generar Tanda"
+  className="mx-auto"
+  style={{ width:"68%" }}
+/>
+
 **Pasos:**
 1. Definir en `Fecha Inicio` y `Fecha Fin` el rango de días para generar la pauta comercial. Por defecto solo se crea la pauta del día actual, pero puede generarse una semana completa.  
 2. Elegir en la lista las emisoras para las cuales se generará la pauta.  
-3. Pulsar **Generar**. Admicom producirá los archivos de pautado comercial (`.log`) para los días seleccionados.
+3. Pulsar **OK**. Admicom producirá los archivos de pautado comercial (`.log`) para los días seleccionados.
 
 Las tandas generadas pueden visualizarse en el módulo **CyberPlay Editor**, donde se muestra la grilla integrada (tandas, música, eventos). Además, el módulo **Aaudit** permite obtener reportes de lo efectivamente emitido al aire.
 
@@ -209,4 +234,3 @@ Al finalizar la generación de tandas se muestra un informe con los avisos recha
 - **CAT:** Conflicto de categoría. Dos avisos del mismo rubro intentan entrar en una tanda que no permite repetición. Solo se emitirá el de mayor prioridad.  
 - **POS:** Conflicto de posiciones. Dos avisos con igual prioridad y misma ubicación compiten en una tanda. Revisar la prioridad de categorías o cambiar la posición en tanda.  
 - **REP:** Aviso repetido. Se intentó programar el mismo aviso dos veces en la misma tanda, lo cual no está permitido.
-
