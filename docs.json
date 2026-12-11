@@ -51,10 +51,10 @@
             ]
           },
           {
-            "tab": "Consolas UNIDEX",
+            "tab": "Consolas IP",
             "anchors": [
               {
-                "anchor": "UX24 / UX18",
+                "anchor": "UNIDEX UX24 / UX18",
                 "icon": "book-open",
                 "groups": [
                   {
