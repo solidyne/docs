@@ -209,9 +209,7 @@
                 "groups": [
                   {
                     "group": "Notas de aplicación",
-                    "pages": [
-                      "es/unidex/unidex_appnote_downstream"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -1007,7 +1005,9 @@
                 "groups": [
                   {
                     "group": "Aplication notes",
-                    "pages": []
+                    "pages": [
+                      "en/unidex/unidex_appnote_downstream"
+                    ]
                   }
                 ]
               }
