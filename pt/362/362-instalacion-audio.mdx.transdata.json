@@ -1,6 +1,41 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "227734ae3959e5656f15c7d976cdca189008c80edb194f4ab943999ea04f181f",
-  "sections": []
+  "sections": [
+    {
+      "hash": "0644d9814160b7a0c7320e0da50e091b7b0d946dbeeb0b106078e7d3767066af",
+      "translation": "## Entradas e saídas analógicas\n\n<img\n  src=\"/images/362/362-trasero-audio.png\"\n  alt=\"362 Traseira Áudio Pn\"\n  title=\"362 Traseira Áudio Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"73%\" }}\n/>\n\n| **Identificador** | **Tipo / Conector**               | **Nível nominal** | **Detalhes**                                                                               |\n| :---------------: | --------------------------------- | :---------------: | ------------------------------------------------------------------------------------------ |\n| **1**             | Entradas balanceadas (XLR fêmea) | \\+4 dBu           | balanceadas eletronicamente <br />600 Ohms                                                |\n| **2**             | Entradas não balanceadas (RCA)     | –10 dBV aprox.    | Maior ganho, destinadas a sinais mais fracos. Impedância 10 KOhms                     |\n| **3**             | Entrada balanceada estéreo (RJ45) | \\+4 dBu           | [Diagramas de pinos e cabos adaptadores para montagem de cabos](/es/diagramas/RJ45-pinout) |\n| **4** | Saídas balanceadas (XLR macho) | +4 dBu | balanceadas eletronicamente <br />600 Ohms / 10 KOhms. Entrega o áudio processado com de-ênfase. |\n\n<Info>\n  A conexão para XLR é padrão: malha ao **pino 1**, os condutores internos a **2 (sinal \\+)** e **3 (sinal –)**\n</Info>",
+      "title": "Entradas y salidas analógicas",
+      "level": 2
+    },
+    {
+      "hash": "3170c0637fba93bdfb4b62da8cf9477e69329bc04ed57829496eba9f1018e738",
+      "translation": "## Entrada/saída digital por USB\n\nO modelo **Audimax 362HD/USB** inclui um módulo _opcional_ para enviar e receber áudio por meio de conexão a um PC com um cabo USB A/B padrão.\n\n- Ao conectar-se a um computador Windows<sup>©</sup>, o S.O. reconhece automaticamente o processador e instala os drivers necessários.<br />Não são necessários drivers adicionais.\n- O equipamento é reconhecido como uma **placa de áudio estéreo convencional**:\n  - Dispositivo de **reprodução USB** → corresponde à **entrada de áudio para o processador**.\n  - Dispositivo de **captura USB** → corresponde à **saída de áudio do processador**.",
+      "title": "Entrada/salida digital por USB",
+      "level": 2
+    },
+    {
+      "hash": "d2bbf4a7012dc604faea33d5fc6c9ba3c0e69c949d1e0135b23ca71db22185d2",
+      "translation": "### Sinal de áudio em USB\n\n<Card title=\"Sinal de áudio em USB\" type=\"info\">\n   O USB entrega o sinal de áudio processado com de-ênfase, ou seja, o mesmo sinal enviado ao ar via MPX, mas com compensação de pré-ênfase. Equivale a ter o áudio da rádio sintonizada, mas sem a cadeia de transmissão no meio.\n</Card>",
+      "title": "Señal de audio en USB",
+      "level": 3
+    },
+    {
+      "hash": "82908f1bc0e5dd05e29b96d78b6074a26db9a9dd5c0d1dcefa0ac3fab390e87e",
+      "translation": "### USB e a importância de uma boa conexão de aterramento\n\n- Antes de conectar a porta USB, certificar-se de que a **console e o PC estejam corretamente conectados ao aterramento** por meio de tomadas de alimentação de três terminais.\n\n<Danger>\n  Verificar com um multímetro (escala 25 V CA) entre o chassi do PC e o chassi da console.\\\n  A leitura deve ser 0 V. Caso contrário, a entrada USB do processador ou do computador poderá ser danificada.\n</Danger>\n\n- Evitar trocar os cabos USB de porta, pois o Windows pode reatribuir a ordem dos dispositivos ou alterar a atribuição no software.\n\n---",
+      "title": "USB y la importancia de una buena conexión a tierra",
+      "level": 3
+    },
+    {
+      "hash": "9b90ec0d46fd5ec12d280436e54a1fbfc7c5e7017507833310fffc2cdbc081aa",
+      "translation": "## Modo HD (High Definition)\n\nO **modo HD** é indicado para aplicações de áudio nas quais não se utiliza o estágio de codificação estéreo de FM (MPX).\n\n- Emissoras totalmente digitais (HD Radio e streaming).\n- Aplicações de reforço sonoro (pequenas salas, auditórios, centros comerciais).\n\n**Ao comutar para o modo HD:**\n\n- Desativa-se a rede de pré-ênfase de FM (e, portanto, o de-ênfase das saídas de áudio).\n- Habilita-se um **limitador de ação rápida** nas saídas.\n- Desativam-se as saídas **MPX**.",
+      "title": "Modo HD (High Definition)",
+      "level": 2
+    },
+    {
+      "hash": "dd7697be4ac39b0de1d3f1e260045446034cb1cf83104b96ae5949af87bc64f3",
+      "translation": "### Habilitar modo HD\n\nPara alterar o modo de operação é necessário acessar os **micro-interruptores internos**, removendo a tampa superior do equipamento.\n\n<img\n  src=\"/images/362/362-instalacion-HD.jpg\"\n  alt=\"362 Instalacion HD Jp\"\n  title=\"362 Instalacion HD Jp\"\n  style={{ width:\"41%\" }}\n/>\n\n- Interruptores todos **ON** = Modo FM\n- Interruptores todos **OFF** = Modo HD\n\nO estado é indicado na frente do equipamento por meio do LED **“FM”**:\n\n- Aceso = FM\n- Apagado = HD\n\n<Info>\n  De fábrica, a unidade vem configurada em **modo FM**.\n</Info>",
+      "title": "Habilitar modo HD",
+      "level": 3
+    }
+  ]
 }

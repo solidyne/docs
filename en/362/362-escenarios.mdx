@@ -1,8 +1,10 @@
 ---
-title: "Work Scenarios"
-description: "Application Scenarios"
-keywords: ["MPX", "streaming", "remote access", "retransmission", "HD mode", "AGC", "multiband compression"]
-tags: ["procesadores", "362", "Audimax 362"]
+title: "Work scenarios"
+description: "Application cases"
+keywords:
+  ["MPX", "streaming", "remote access", "rebroadcast", "HD mode", "AGC", "multiband compression"]
+tags:
+  ["procesadores", "362", "Audimax 362"]
 translation:
   source_lang: "es"
   target_lang: "en"
@@ -11,72 +13,84 @@ translation:
   reviewed_at: "AAAAMMDD"
 ---
 
-## FM Stereo Processor and Coder
+## FM Processor
 
-This is the typical use as an **FM audio processor**.\
-The unit is located at the **transmitter site** and is connected, via the **MPX output**, to the main transmitter.
+This is the normal use as an **FM audio processor**.<br />The equipment is located at the **transmitter site** and connects, via the **MPX output**, to the main transmitter.
 
-- The **secondary MPX output** allows connection to a backup transmitter.
+- The **secondary MPX output** allows connecting a second backup transmitter.
 - The program signal enters through the **analog inputs**.
 
 <Warning>
   Always use the appropriate input (**balanced or unbalanced**) according to the on-air console.
 </Warning>
 
-When the transmitter site is remote from the studio, the processor is installed at the transmitter site and receives the program audio (PGM) via a point-to-point link, which can be:
+When the transmitter site is far from the studio, the processor is installed at the site and receives the program audio (PGM) via a point-to-point link, which can be:
 
-- RF audio.
-- Digital audio via fiber optic or UHF.
+- Analog audio over RF.
+- Digital audio via a physical or wireless IP link.
 
-### USB Output for External Streaming
+## FM + streaming
 
-Requires the **Audimax 362HD/USB** model.\
-The **USB connection operates independently from MPX**, allowing the same on-air processing to be used for Internet streaming.
+For low-power station cases where the studio, transmission equipment, and antenna are at the same location, it can be useful to use the processor's audio outputs to send audio to the computer handling the streaming, even if it handles audio and video streaming.
 
-- The processor receives the program signal through analog inputs.
-- Sends the processed audio to both the **digital USB output** and **MPX outputs**.
-- A computer receives the audio via USB for streaming purposes.
-
-This configuration provides:
+In this way:
 
 - **MPX** → FM transmitter.
-- **USB** → streaming computer.
+- **XLR or USB outputs** → computer handling the streaming.
 
-<Note>
-  It's recommended to install **remote access software** on the computer to facilitate monitoring of the streaming system.
-</Note>
+<img
+  src="/images/362/362-fm-streaming-av.png"
+  alt="Diagram of FM and audiovisual streaming at the same location: microphones go to the console, cameras to the computer; the console sends balanced program to the Audimax 362HD and control to the computer; the processor delivers MPX to the transmitter and processed audio via XLR to the computer."
+  className="mx-auto"
+/>
+
+<Info>
+  The XLR and USB (optional) audio outputs of the unit are de-emphasized, meaning they deliver the processed audio signal that is sent on-air via MPX, but with pre-emphasis compensation. It is equivalent to having the audio of the radio tuned in, but without the transmission chain in between.
+</Info>
+
+In installations where the transmitter site is away from the studio, using the audio outputs for streaming is impractical because it requires a computer at the transmitter site just for audio streaming. And if the streaming is audiovisual, it requires bidirectional transport between the studio and the transmitter site to bring the analog audio from the Audimax 362. In these cases, it is simpler:
+
+- Use the tuned off-air signal as the audio source for streaming. An economical and simple solution, but it requires a good tuner and good local reception.
+- Use a second processor for streaming. This is the recommended option. A second Audimax 362 in HD mode could fulfill that function.
+
+<Tip>
+  There are other more costly and complex solutions, beyond the scope of this analysis. Use a processor at the transmitter site capable of generating an audio stream to bring it over an IP link; or a software processing chain on the same streaming computer.
+</Tip>
 
 ---
 
 ## Incoming Streaming Rebroadcast on FM
 
-This setup also requires the **Audimax 362HD/USB** model and an external computer.\
-It is used, for example, in **signal repeater stations**.
+This scheme requires the **Audimax 362HD/USB** model and an external computer.<br />It is used, for example, in **signal repeater stations**.
 
 - An external computer receives the streaming from the main station (via Internet or LAN).
-- It decodes it and sends it in **PCM** to the processor through the USB connection.
+- It decodes it and sends **PCM** to the processor through the USB connection.
 - The Audimax 362 processes the audio and delivers it to the **MPX outputs**, which feed the FM transmitter.
 
 <Note>
-  It is recommended to install **remote access** software on the computer for monitoring the streaming encoder.
+  It is recommended to install **remote access** software on the computer for monitoring of the streaming encoder.
 </Note>
 
 ---
 
-## Uses as an Audio Processor (HD Mode)
+## HD Radio, streaming processor and sound reinforcement (HD mode)
 
-In **HD mode (High Definition)**, the Audimax 362HD can be used in applications requiring dynamic control or loudness enhancement **without FM transmission** (MPX disabled; see [HD Mode](/en/362/362-instalacion-audio)).
+In **HD mode (High Definition)**, the Audimax 362HD can be used in all types of audio applications that require dynamic control or increased loudness **without FM transmission** (MPX disabled; see [HD Mode](/en/362/362-instalacion-audio)).
 
-### Application Examples:
+<Check>
+  In this mode the processor disables FM mode and provides a full frequency response and eliminates pre-emphasis.
+</Check>
 
-- Radio stations with digital broadcasting (HD Radio).
+### Application examples:
+
+- Radio stations with digital transmission (HD Radio).
 - High-quality streaming transmission.
-- Audio pre-processing in mobile field units.
-- Sound reinforcement in small shows or rehearsal rooms.
-- Venues, auditoriums, conferences, and functional music systems.
+- Audio pre-processing in outside broadcast vehicles.
+- Sound reinforcement for small shows or rehearsal rooms.
+- Venues, auditoriums, conferences, and background music systems.
 
 In this mode:
 
-- Peak control allows for maximum utilization of the digital range, with a minimal safety margin (2–3 dB) to avoid clipping on encoding overshoots.
+- Peak control makes the most of the digital range, with a minimal safety margin (2–3 dB) to prevent clipping on encoding overshoots.
 - A **soft clipper** is coupled to the audio outputs, which limits peaks after the multiband compressor and protects the PA power stages.
-- The combination of **AGC** and **multiband compression** maintains a uniform and clear sound, independent of input signal variations.
+- The combination of **AGC** and **multiband compression** maintains a uniform, clear sound regardless of input signal variations.

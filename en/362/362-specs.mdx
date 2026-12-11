@@ -1,5 +1,5 @@
 ---
-title: "Technical Specifications"
+title: "Technical specifications"
 tags: ["362", "Audimax 362"]
 translation:
   source_lang: "es"
@@ -9,75 +9,76 @@ translation:
   reviewed_at: "AAAAMMDD"
 ---
 
-## General Specifications
+## General specifications
 
 <Accordion title="Inputs">
   - **Balanced stereo**: XLR-3 and RJ45 connectors\
-    Auto-adjusting level 0 dBu to +15 dBu, Z = 600/10 kΩ
+    Auto-adjusting level 0 dBu to \+15 dBu, Z = 600/10 kΩ
   - **Unbalanced stereo**: RCA connectors\
     Auto-adjusting level –15 dBu to 0 dBu, Z = 10 kΩ
   - **Digital USB (optional)**
 </Accordion>
 
 <Accordion title="Outputs">
-  - **Balanced stereo**: XLR connectors, +4 dBu, Z = 600/10 kΩ\
-    With de-emphasis (flat response).
+  - **Balanced stereo**: XLR connectors, +4 dBu, Z = 600/10 kΩ
   - **Digital USB (optional)**
+  - Both deliver processed audio with de-emphasis ("flat" response).
 </Accordion>
 
-<Accordion title="MPX Outputs">
+<Accordion title="MPX outputs">
   - Dual MPX output with independent level adjustment (4 Vpp, factory setting), Z = 600/10 kΩ.
-  - Differential output to cancel hum caused by ground loops between transmitter and studio grounding.
+  - Differential output to cancel hum from ground loops between the transmitter and the studio ground connection.
 </Accordion>
 
-<Accordion title="Audio Specifications">
-  - **Frequency response**: 20 – 16,000 Hz ±0.5 dB (measured below compression/limiting threshold).
-  - **Total harmonic distortion**: < 0.02% (30 – 15,000 Hz).
-  - **Noise**: < –90 dBA referenced to 100% modulation.
-  - **Stereo separation**: > 75 dBA.
-  - **Subsonic filter**: 2nd order Chebyshev, 15 Hz.
+<Accordion title="Audio specifications">
+  - **Frequency response**: 20 – 16,000 Hz ±0.5 dB (measured below the compression/limiting threshold).
+  - **Harmonic distortion**: \< 0.02% (30 – 15,000 Hz).
+  - **Noise**: \< –90 dBA referenced to 100% modulation.
+  - **Stereo separation**: \> 75 dBA.
+  - **Subsonic filter**: 2nd-order Chebyshev, 15 Hz.
 </Accordion>
 
 <Accordion title="Processing">
   - **Asymmetric cancellation**: 5:1 ratio, Kahn-Bonello method.
   - **Expander**: 10:1 slope, 100 µs attack.
   - **AGC (wideband)**: VCA-controlled.\
-    Range: 30 dB (–10 dB / +20 dB relative to nominal input level).
+    Range: 30 dB (–10 dB / \+20 dB relative to the nominal input level).
   - **Multiband compression**:
-    - 3 bands, 18 dB/octave, linear phase divider.
+    - 3 bands, 18 dB/octave, linear-phase crossover.
     - Compressors: 30 dB range, 5:1 slope.
     - Automatic attack.
-    - Recovery: controlled by _Energy_ knobs.
-    - Clipper with IM cancellation (> 30 dB attenuation below 250 Hz).
+    - Recovery: controlled by the _Energy_ knobs.
+    - Clipper with IM canceller (\> 30 dB attenuation below 250 Hz).
     - Dynamic EQ: 0 – 12 dB of dynamic boost in lows, mids and highs.
 </Accordion>
 
-<Accordion title="Power Supply">
-  115 V / 230 V (rear panel selector)\
+<Accordion title="Power supply">
+  115 V / 230 V (rear-panel selector)\
   50/60 Hz, 20 W
 </Accordion>
 
 <Accordion title="Dimensions">
-  19" rack mount module (44.4 mm).
+  19" rack-mount module (44.4 mm).
 </Accordion>
 
 ---
 
 ## Stereo Coder Specifications
 
-<Accordion title="Audio input">
-  2 Vpp for 100% MPX output (4 Vpp).
+<Accordion title="Pre-emphasis">
+  Fixed, factory-set: 50 µs or 75 µs
 </Accordion>
 
 <Accordion title="Audio specifications">
+  - **Audio input:** 2 Vpp for 100% MPX output (4 Vpp).
   - **Frequency response**:
-    - 15 kHz / 5th order elliptic LP filter, –1 dB at 15 kHz.
+    - 15 kHz / 5th-order elliptic LP filter, –1 dB at 15 kHz.
     - 20 – 14,000 Hz ±0.25 dB.
-    - Attenuation at 19 kHz > 40 dB.
+    - Attenuation at 19 kHz \> 40 dB.
   - **Harmonic distortion**:
-    - < 0.01% THD (20 – 15,000 Hz).
+    - \< 0.01% THD (20 – 15,000 Hz).
     - Typical: 0.003% @ 1 kHz.
-  - **S/N ratio**: > 90 dBA (ref. 100% modulation).
+  - **S/N ratio**: \> 90 dBA (ref. 100% modulation).
   - **Stereo separation**: 65 dB @ 1 kHz.
 </Accordion>
 

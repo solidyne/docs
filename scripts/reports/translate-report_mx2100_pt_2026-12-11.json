@@ -1,0 +1,28 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "duration_sec": "163.49",
+  "results": {
+    "pt": {
+      "translated": 4,
+      "skipped": 4,
+      "errors": 0,
+      "total": 8,
+      "skippedReviewed": 0,
+      "forcedUpdates": 0,
+      "totalSections": 26,
+      "translatedSections": 26,
+      "reusedSections": 0,
+      "failedSections": 0,
+      "migratedFiles": 0,
+      "linkLocalization": {
+        "filesChanged": 1,
+        "linksChanged": 1,
+        "anchorsChanged": 0,
+        "warnings": []
+      }
+    }
+  },
+  "skipped_reviewed": 0,
+  "forced_updates": 0,
+  "migrated_files": 0
+}

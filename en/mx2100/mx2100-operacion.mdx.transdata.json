@@ -20,14 +20,26 @@
       "level": 3
     },
     {
-      "hash": "7c7f206ac2ac4851d845a0c883b79ee54d375b32575e7d9bc8fca5fa8974fc77",
-      "translation": "## Program Mixer\n\nThe program signal (**PGM**) is generated from the sum of the sources: **MIC-1, MIC-2, MIC-3, MIC-4 (built-in), LINE, Bluetooth, and USB**.\\\nSome inputs share controls and their availability depends on the console's connection method.\n\n- The PGM signal is sent to the radio via telephone or computer with Internet.\n- It is also present at the **BAL OUT** connector on the rear panel.\n\n**MIC-3/USB Control**\n\nSwitches between the MIC-3 input or the computer connected to the USB. When the MX2100 is used connected to a computer for Internet transmission, a microphone **must be connected to MIC-3**. In this condition, USB does not enter the PGM mix, but it is heard in the headphones as a direct return.\n\n**MIC-4/LIN/Bluetooth Control**\n\nHandles the signal from the built-in mic, the LINE input, or the Bluetooth device; depending on the operating condition:\n\n- MIC-4 signal is available if USB or the line input is **NOT** being used.\n- LINE signal is available only when LIN-4 is connected (overrides MIC-4).\n- Bluetooth return is available in the PGM mix only when the console is connected via USB (scenario of transmission from the external computer).",
+      "hash": "8acdd4819f5579528e22881ead59a6734479ec3d929eeffc51f51a4b28cfe870",
+      "translation": "## Program Mixer\n\nThe program signal (**PGM**) is generated from the sum of the sources: **MIC-1, MIC-2, MIC-3, MIC-4 (built-in), LINE, Bluetooth and USB**.\\\nSome inputs share controls and their availability depends on the console's connection method.\n\n- The PGM signal is sent to the Studio via mobile phone, or using a computer with Internet. A land line (POTS) is also available, although it is very rarely used today.\n- PGM is also present on the **BAL OUT** connector on the rear panel.",
       "title": "Mezclador de programa",
       "level": 2
     },
     {
-      "hash": "7a3942782b502f42f3b4b2a762aa6f015ad1afb14b18604565b8703c5a6e038d",
-      "translation": "## Headphones\n\nThe headphone mix varies depending on the usage mode:\n\n- **(a) Telephone communication (land line or Bluetooth):**\n  - PGM mix: MIC-1, MIC-2, MIC-3, and Line/MIC-4.\n  - Direct return from Studios (hybrid or Bluetooth).\n  - Ring tone on incoming calls.\n- **(b) USB and external computer with unidirectional streaming:**\n  - PGM mix: MIC-1, MIC-2, USB, and Bluetooth (used to bring another mobile phone on-air).\n  - Return from USB (return from Studios is not used due to streaming delay).\n- **(c) USB and external computer with real-time link (VoIP):**\n  - PGM mix: MIC-1, MIC-2, MIC-3, and LINE.\n  - USB return (Studios).\n  - Bluetooth return.\n  - Hybrid return.\n\n<Note>\n  The field reporter hears themselves through the program mix.\\\n  The operator in Studios does not need to forward their signal.\n</Note>\n\n<Warning>\n  The noise floor in the headphones increases if the hybrid is active (the **ON-AIR** button is pressed).\\\n  Verify that it is not pressed when the hybrid is not in use.\n</Warning>\n\n---",
+      "hash": "abbc7c145e84dd44d860ae41a48bd0f2f9b42b91a323c4792f27e8d1d0ca4bfe",
+      "translation": "### **MIC-3/USB Control**\n\nHandles two signals depending on the console connection:\n\n- MIC-3 → if the MIC-3 input is connected\n- USB → if MIC-3 is not connected.\n\nWhen the MX2100 is used connected to a computer for Internet streaming, a microphone **must be connected to MIC-3**. Under this condition, USB does not enter the PGM mix and is heard in headphones as direct return.",
+      "title": "**Control MIC-3/USB**",
+      "level": 3
+    },
+    {
+      "hash": "4f9a989f7e794a86199e6627d2ee2c93653490eeaf2fd1652d68a8fa9e58bbf6",
+      "translation": "### **MIC-4/LINE/Bluetooth Control**\n\nHandles the signal from the built-in microphone, the LINE input, or the Bluetooth device, depending on the operating condition:\n\n- MIC-4 signal → available if USB **OR** the line input is **NOT** connected.\n- LINE signal → available only when LIN-4 is connected (overrides MIC-4).\n- Bluetooth audio → available in the PGM mix only when the console is connected via USB (scenario for broadcasting from an external computer).\n\n<Note>\n  Bluetooth audio is always present in the headphone mix. The level in the headphones is adjusted from the phone.\n</Note>",
+      "title": "**Control MIC-4/LIN/Bluetooth**",
+      "level": 3
+    },
+    {
+      "hash": "47db27bb26c5c146f69a31d2e662c8c13e9702a61df1d620f261bdf28ea007fa",
+      "translation": "## Headphones\n\nThe signals present in the headphone mix vary depending on the usage mode:\n\n- **(a) Telephone communication (land line or Bluetooth):**\n  - PGM mix: MIC-1, MIC-2, MIC-3, and Line/MIC-4.\n  - Direct return from Studio (hybrid or Bluetooth).\n  - Ring tone on incoming calls.\n- **(b) USB and external computer with unidirectional streaming:**\n  - PGM mix: MIC-1, MIC-2, USB, and Bluetooth (used to bring another mobile phone on-air).\n  - Return from USB (but not used as a return from Studio due to the high latency of streaming).\n- **(c) USB and external computer with real-time link (VoIP):**\n  - PGM mix: MIC-1, MIC-2, MIC-3, and LINE.\n  - USB return (Studio).\n  - Bluetooth return.\n  - Hybrid return.\n\n<Note>\n  The field reporter hears themselves through the program mix.\\\n  The Studio operator does not need to re-send their signal.\n</Note>\n\n<Warning>\n  The noise floor in the headphones increases if the hybrid is active (**ON-AIR** button pressed).\\\n  Verify it is not pressed when the hybrid is not in use.\n</Warning>\n\n---",
       "title": "Auriculares",
       "level": 2
     },
@@ -38,7 +50,7 @@
       "level": 2
     },
     {
-      "hash": "3d1d8436c1b9afa1d1122c58cccb204f4d0001a540f7a5aaefa5abec063f9feb",
+      "hash": "fc232db5c1550731eb1f7e84c01a64d925e0911e4547c989c3f3ab3a44d3d032",
       "translation": "### Compressor Action\n\nThe MX2100 incorporates an **automatic compressor + limiter**, which keeps signal peaks constant at the output.\n\n- Improves the signal-to-noise ratio.\n- Ensures uniformity across different transmission channels.",
       "title": "Acción del compresor",
       "level": 3

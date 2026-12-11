@@ -1,6 +1,17 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "cdc96c9f5c8dd04a7dd812d6a75ac4f677ce86c46383da124c20194c1b38727f",
-  "sections": []
+  "sections": [
+    {
+      "hash": "6614901974f0a43e660a900f0a7be566f8416d91f456aaab3f257bd68274520d",
+      "translation": "## Especificações gerais\n\n<Accordion title=\"Entradas\">\n  - **Balanceada estéreo**: conectores XLR-3 e RJ45\\\n    Nível com autoajuste de 0 dBu a \\+15 dBu, Z = 600/10 kΩ\n  - **Não balanceada estéreo**: conectores RCA\\\n    Nível com autoajuste de –15 dBu a 0 dBu, Z = 10 kΩ\n  - **Digital USB (opcional)**\n</Accordion>\n\n<Accordion title=\"Saídas\">\n  - **Balanceada estéreo**: conectores XLR, +4 dBu, Z = 600/10 kΩ\n  - **Digital USB (opcional)**\n  - Ambas entregam áudio processado com de-emphasis (resposta \"plana\").\n</Accordion>\n\n<Accordion title=\"Saídas MPX\">\n  - Saída MPX dupla com ajuste independente de nível (4 Vpp, ajuste de fábrica), Z = 600/10 kΩ.\n  - Saída diferencial para cancelar zumbidos por laços entre o transmissor e o aterramento do estúdio.\n</Accordion>\n\n<Accordion title=\"Especificações de áudio\">\n  - **Resposta em frequência**: 20 – 16.000 Hz ±0,5 dB (medido abaixo do limiar de compressão/limitação).\n  - **Distorção harmônica**: \\< 0,02 % (30 – 15.000 Hz).\n  - **Ruído**: \\< –90 dBA referido a 100 % de modulação.\n  - **Separação estéreo**: \\> 75 dBA.\n  - **Filtro subsônico**: Chebyshev 2ª ordem, 15 Hz.\n</Accordion>\n\n<Accordion title=\"Processamento\">\n  - **Cancelamento assimétrico**: relação 5:1, método Kahn-Bonello.\n  - **Expansor**: taxa 10:1, ataque de 100 µs.\n  - **AGC (banda larga)**: controlado por VCA.\\\n    Faixa: 30 dB (–10 dB / \\+20 dB em relação ao nível nominal de entrada).\n  - **Compressão multibanda**:\n    - 3 bandas, 18 dB/oitava, divisor de fase linear.\n    - Compressores: faixa 30 dB, taxa 5:1.\n    - Ataque automático.\n    - Recuperação: controlada pelos botões _Energy_.\n    - Clipper com cancelador IM (\\> 30 dB de atenuação abaixo de 250 Hz).\n    - Dynamic EQ: 0 – 12 dB de reforço dinâmico em graves, médios e agudos.\n</Accordion>\n\n<Accordion title=\"Alimentação\">\n  115 V / 230 V (seletor no painel traseiro)\\\n  50/60 Hz, 20 W\n</Accordion>\n\n<Accordion title=\"Dimensões\">\n  Módulo de montagem em rack 19\" (44,4 mm).\n</Accordion>\n\n---",
+      "title": "Especificaciones generales",
+      "level": 2
+    },
+    {
+      "hash": "7e294998405a8c159beb1505b7e4aa70432e875a9549ced57c067bbb40a217e2",
+      "translation": "## Especificações do Codificador Estéreo\n\n<Accordion title=\"Pré-ênfase\">\n  Fixo, definido em fábrica: 50 uS ou 75 uS\n</Accordion>\n\n<Accordion title=\"Especificações de áudio\">\n  - **Entrada de áudio: **2 Vpp para 100 % de saída MPX (4 Vpp).\n  - **Resposta em frequência**:\n    - 15 kHz / filtro LP elíptico de 5ª ordem, –1 dB a 15 kHz.\n    - 20 – 14.000 Hz ±0,25 dB.\n    - Atenuação a 19 kHz \\> 40 dB.\n  - **Distorção harmônica**:\n    - \\< 0,01 % THD (20 – 15.000 Hz).\n    - Típica: 0,003 % @ 1 kHz.\n  - **Relação S/R**: \\> 90 dBA (ref. 100 % de modulação).\n  - **Separação estéreo**: 65 dB @ 1 kHz.\n</Accordion>\n\n<Accordion title=\"Supressão de harmônicos\">\n  - 38 kHz: melhor que –70 dB (ref. 100 % de modulação).\n  - 57, 76 e 95 kHz: melhor que –75 dB (ref. 100 % de modulação).\n</Accordion>\n\n<Accordion title=\"Estabilidade do tom piloto\">\n  ±0,002 % (±0,5 Hz).\n</Accordion>",
+      "title": "Stereo Coder Specifications",
+      "level": 2
+    }
+  ]
 }

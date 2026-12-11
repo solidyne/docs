@@ -1,6 +1,6 @@
 ---
-title: "Audio Connections"
-description: "Audio Connections"
+title: "Audio connections"
+description: "Audio connections"
 keywords: ["inputs", "outputs", "USB", "HD mode", "dip-switch"]
 tags: ["procesadores", "362", "Audimax 362"]
 translation:
@@ -11,47 +11,52 @@ translation:
   reviewed_at: "AAAAMMDD"
 ---
 
-## Analog Inputs and Outputs
+## Analog inputs and outputs
 
 <img
   src="/images/362/362-trasero-audio.png"
-  alt="362 Trasero Audio Pn"
-  title="362 Trasero Audio Pn"
+  alt="362 Rear Audio Pn"
+  title="362 Rear Audio Pn"
   className="mx-auto"
   style={{ width:"73%" }}
 />
 
-| **Identifier** | **Type / Connector**               | **Nominal Level** | **Details**                                                                               |
+| **Identifier** | **Type / Connector**               | **Nominal level** | **Details**                                                                               |
 | :---------------: | --------------------------------- | :---------------: | ------------------------------------------------------------------------------------------ |
-| **1**             | Balanced inputs (female XLR) | \+4 dBu           | Electronically balanced <br />600 Ohms                                                |
+| **1**             | Balanced inputs (female XLR) | \+4 dBu           | electronically balanced <br />600 Ohms                                                |
 | **2**             | Unbalanced inputs (RCA)     | –10 dBV approx.    | Higher gain, intended for weaker signals. Impedance 10 KOhms                     |
-| **3**             | Balanced stereo input (RJ45) | \+4 dBu           | [Pin diagrams and adapter cables for cable assembly](/en/diagramas/RJ45-pinout) |
-| **4**             | Balanced outputs (male XLR)   | \+4 dBu           | Electronically balanced <br />600 Ohms / 10 KOhms                                     |
+| **3**             | Balanced stereo input (RJ45) | \+4 dBu           | [Pinout diagrams and adapter cables for cable assembly](/en/diagramas/RJ45-pinout) |
+| **4** | Balanced outputs (male XLR) | +4 dBu | electronically balanced <br />600 Ohms / 10 KOhms. Delivers the processed de-emphasized audio. |
 
 <Info>
-  The XLR connection is standard: shield to **pin 1**, inner conductors to **2 (signal \+)** and **3 (signal –)**
+  The XLR connection is standard: shield to **pin 1**, internal conductors to **2 (signal \+)** and **3 (signal –)**
 </Info>
 
-## Digital Input/Output via USB
+## Digital input/output via USB
 
-The **Audimax 362HD/USB** model includes an optional module for sending and receiving audio via a standard USB A/B cable connection to a PC.
+The **Audimax 362HD/USB** model includes an _optional_ module for sending and receiving audio by connecting to a PC with a standard USB A/B cable.
 
-- When connected to a **<sup>Windows©</sup>** computer, the system automatically recognizes the processor and installs the necessary drivers.\
-  No additional drivers are required.
-- The unit is recognized as a **stereo audio card**:
-  - **USB playback device** → corresponds to the **audio input to the processor**.
-  - **USB capture device** → corresponds to the **audio output from the processor**.
+- When connected to a Windows<sup>©</sup> computer, the OS automatically recognizes the processor and installs the necessary drivers.<br />No additional drivers are required.
+- The unit is recognized as a **conventional stereo sound card**:
+  - **USB playback** device → corresponds to the **audio input to the processor**.
+  - **USB capture** device → corresponds to the **audio output from the processor**.
 
-### About USB Detection
+### Audio signal on USB
 
-- Before connecting the USB port, ensure that the **console and the PC are properly grounded** through three-prong power plugs.
+<Card title="Audio signal on USB" type="info">
+   USB delivers the processed, de-emphasized audio signal, that is, the same signal sent on-air via MPX, but with pre-emphasis compensation. It is equivalent to having the audio of a tuned radio receiver, but without the transmission chain in between.
+</Card>
+
+### USB and the importance of a good ground connection
+
+- Before connecting the USB port, make sure that the **console and the PC are properly grounded** through three-prong power plugs.
 
 <Danger>
-  Verify with a tester (25 V AC scale) between the PC chassis and the console chassis.\
-  The reading should be 0 V. Otherwise, the USB input of the processor or the computer could be damaged.
+  Check with a tester (25 V AC scale) between the PC chassis and the console chassis.\
+  The reading must be 0 V. Otherwise, the USB input of the audio processor or the computer could be damaged.
 </Danger>
 
-- Avoid changing USB port cables, as Windows may reassign the order of devices.
+- Avoid switching the USB cables between ports, as Windows may reassign the order of the devices or alter the assignment in the software.
 
 ---
 
@@ -68,25 +73,25 @@ The **HD mode** is designed for audio applications where the FM stereo encoding 
 - A **fast-acting limiter** is enabled on the outputs.
 - The **MPX** outputs are deactivated.
 
-### Enable HD Mode
+### Enabling HD mode
 
-To change the operating mode, it is necessary to access the **internal micro-switches** by removing the top cover of the unit.
+To change the operating mode, you must access the **internal micro-switches** by removing the top cover of the unit.
 
 <img
   src="/images/362/362-instalacion-HD.jpg"
-  alt="362 Installation HD Jp"
-  title="362 Installation HD Jp"
+  alt="362 Instalacion HD Jp"
+  title="362 Instalacion HD Jp"
   style={{ width:"41%" }}
 />
 
-- All switches **ON** = FM Mode
-- All switches **OFF** = HD Mode
+- Switches all **ON** = FM mode
+- Switches all **OFF** = HD mode
 
-The status is indicated on the front panel by the **“FM”** LED:
+The status is indicated on the front of the unit by the **"FM"** LED:
 
 - Lit = FM
 - Off = HD
 
 <Info>
-  The unit is factory-configured in **FM mode**.
+  From the factory, the unit is configured in **FM mode**.
 </Info>

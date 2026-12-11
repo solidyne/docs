@@ -1,6 +1,35 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "b0430f8217341b7660cafe1a2d839e87b1facf907cc1e5e28424f05b58bab29d",
-  "sections": []
+  "sections": [
+    {
+      "hash": "bea1f106f8910d5acfd5ee29da4f4dc991248831089323e944ad4a18f2f2f40e",
+      "translation": "## Processador de FM\n\nEste é o uso normal como **processador de áudio para FM**.<br />O equipamento fica na **planta transmissora** e é conectado, via **saída MPX**, ao transmissor principal.\n\n- A **saída MPX secundária** permite conectar um segundo transmissor de reserva.\n- O sinal de programa entra pelas **entradas analógicas**.\n\n<Warning>\n  Use sempre a entrada adequada (**balanceada ou não balanceada**) de acordo com a console no ar.\n</Warning>\n\nQuando a planta transmissora está distante do estúdio, o processador é instalado na planta e recebe o áudio de programa (PGM) por meio de um enlace ponto a ponto (PTP), que pode ser:\n\n- Áudio analógico por RF.\n- Áudio digital via enlace IP físico ou sem fio.",
+      "title": "Procesador de  FM",
+      "level": 2
+    },
+    {
+      "hash": "dfc554eca4997525c787815edf1b15b19f082a98908a9819985f213b3d632573",
+      "translation": "## FM + streaming\n\nPara os casos de emissoras de baixa potência que têm o estúdio, o equipamento de transmissão e a antena na mesma localização, pode ser útil usar as saídas de áudio do processador como envio de áudio para o computador responsável pelo streaming, mesmo que este seja responsável pelo streaming de áudio e vídeo.\n\nDeste modo:\n\n- **MPX** → transmissor FM.\n- **Saídas XLR ou USB** → computador responsável pelo streaming.\n\n<img\n  src=\"/images/362/362-fm-streaming-av.png\"\n  alt=\"Diagrama de FM e streaming audiovisual em uma mesma localização: os microfones chegam à console, as câmeras ao computador; a console envia programa balanceado ao Audimax 362HD e controle ao computador; o processador entrega MPX ao transmissor e áudio processado por XLR ao computador.\"\n  className=\"mx-auto\"\n/>\n\n<Info>\n  As saídas de áudio XLR e USB (opcional) do equipamento são de-enfatizadas, ou seja, entregam o sinal de áudio processado que é enviado ao ar via MPX, mas com compensação de pré-ênfase. Equivale a ter o áudio da rádio sintonizada, mas sem a cadeia de transmissão no meio.\n</Info>\n\nEm instalações nas quais a planta transmissora está distante do Estúdio, usar as saídas de áudio para streaming é pouco prático, pois requer um computador na planta apenas para o streaming de áudio. E se o streaming for audiovisual, requer um transporte bidirecional entre estúdio e planta para trazer o áudio analógico do Audimax 362. Nesses casos, é mais simples:\n\n- Usar como fonte de áudio para streaming o sinal sintonizado do ar. Uma solução econômica e simples, mas requer um bom sintonizador e boa recepção local.\n- Usar um segundo processador para o streaming. É a opção recomendada. Um segundo Audimax 362 em modo HD poderia cumprir essa função.\n\n<Tip>\n  Há outras soluções mais caras e complexas, que fogem do contexto desta análise. Usar na planta um processador capaz de gerar um stream de áudio para trazê-lo por enlace IP; ou uma cadeia de processamento por software no mesmo computador de streaming.\n</Tip>\n\n---",
+      "title": "FM + streaming",
+      "level": 2
+    },
+    {
+      "hash": "b8563aecebb5f76db981388495be184cebdae341839ff3dcb582da6fcd450542",
+      "translation": "## Retransmissão de streaming de entrada em FM\n\nEste esquema requer o modelo **Audimax 362HD/USB** e um computador externo.<br />É utilizado, por exemplo, em **emissoras repetidoras de sinal**.\n\n- Um computador externo recebe o streaming da estação principal (via Internet ou LAN).\n- Decodifica-o e envia PCM ao processador através da conexão USB.\n- O Audimax 362 processa o áudio e o entrega às **saídas MPX**, que alimentam o transmissor FM.\n\n<Note>\n  Recomenda-se instalar no computador um software de **acesso remoto** para monitoração do encoder de streaming.\n</Note>\n\n---",
+      "title": "Retransmisión de streaming entrante en FM",
+      "level": 2
+    },
+    {
+      "hash": "ae26f563e73694c4d5b8a77c6721c82598f36f6386a00159f7e147afa3363b44",
+      "translation": "## HD Radio, processador de streaming e reforço sonoro (modo HD)\n\nEm **modo HD (High Definition)**, o Audimax 362HD pode ser utilizado em todos os tipos de aplicações de áudio que requerem controle dinâmico ou aumento de loudness **sem transmissão de FM** (MPX desativado; ver [Modo HD](/es/362/362-instalacion-audio)).\n\n<Check>\n  Neste modo, o processador desativa o modo FM e oferece uma resposta em frequência completa e elimina a pré-ênfase.\n</Check>",
+      "title": "HD Radio, procesador de streaming y refuerzo de sonido (modo HD)",
+      "level": 2
+    },
+    {
+      "hash": "941ea66f9a07ecdcffd9d37585b48fef660fcfda701988d6258ed3178453e86c",
+      "translation": "### Exemplos de aplicação:\n\n- Emissoras de rádio com transmissão digital (HD Radio).\n- Transmissão de streaming em alta qualidade.\n- Pré-processamento de áudio em unidades móveis externas.\n- Reforço sonoro em pequenos shows ou salas de ensaio.\n- Recintos, auditórios, conferências e sistemas de música funcional.\n\nNeste modo:\n\n- O controle de picos permite aproveitar ao máximo a faixa digital, com uma margem de segurança mínima (2–3 dB) para evitar cortes nos overshoots da codificação.\n- Um **recortador suave** é acoplado às saídas de áudio, que limita os picos posteriores ao compressor multibanda e protege os estágios de potência do PA.\n- A combinação do **AGC** e da **compressão multibanda** mantém um som uniforme e claro, independentemente das variações do sinal de entrada.",
+      "title": "Ejemplos de aplicación:",
+      "level": 3
+    }
+  ]
 }

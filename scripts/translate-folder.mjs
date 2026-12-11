@@ -14,8 +14,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
-//const MODEL = "anthropic/claude-sonnet-4-6";
-const MODEL = "deepseek/deepseek-v3.2";
+const MODEL = process.env.OPENROUTER_MODEL 
 
 const MAX_TOKENS = 8000;
 const MAX_PARTS = 3;

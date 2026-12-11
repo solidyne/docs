@@ -1,17 +1,14 @@
 ---
-title: "Operação do console"
+title: "Operação da console"
 description: "Descrição dos controles"
 keywords: ["operação"]
-tags: ["consoles portáteis", "exteriores", "MX2100"]
+tags: ["consolas portátiles", "exteriores", "MX2100"]
 translation:
   source_lang: "es"
   target_lang: "pt"
-  status: "draft"
-  version: 0
-  reviewed_by: ""
-  reviewed_at: ""
-  source_hash: "32086199d769633ffffbad21952c1d8b2832f68cde166182a9c44e5724d4c4b5"
-
+  human_revision: 0
+  reviewed_by: "the holy spirit"
+  reviewed_at: "AAAAMMDD"
 ---
 
 <img
@@ -24,88 +21,97 @@ translation:
 
 ## Painel frontal
 
-### Ligar/Desligar
+### Acionamento
 
-O equipamento é ligado pressionando o botão **ON**, seja quando conectado ao carregador ou funcionando com bateria interna.
+O equipamento é ligado pressionando o botão **ON**, esteja ele conectado ao carregador ou funcionando com a bateria interna.
 
 <Note>
-  Quando a unidade está conectada por USB, ao carregador ou a um computador, o LED indicador de carga (**CHG**) permanece aceso mesmo com o console desligado.\
+  Quando a unidade está conectada por USB, ao carregador ou a um computador, o LED indicador de carga (**CHG**) permanece aceso mesmo com a console desligada.\
   Autonomia da bateria: 16 horas em uso contínuo.\
   Tempo de carga total: 12 horas.\
-  O sistema de carga reduz automaticamente a corrente quando atinge 100%, podendo permanecer conectado indefinidamente.
+  O sistema de carga reduz automaticamente a corrente quando atinge 100 %, portanto pode permanecer conectada indefinidamente.
 </Note>
 
 <Warning>
-  Lembre-se de desligar o console após o uso para evitar consumo desnecessário da bateria.
+  Lembre-se de desligar a console após o uso para evitar consumo desnecessário de bateria.
 </Warning>
 
 ---
 
-## Mixador de programa
+## Console de programa
 
 O sinal de programa (**PGM**) é gerado a partir da soma das fontes: **MIC-1, MIC-2, MIC-3, MIC-4 (incorporado), LINE, Bluetooth e USB**.\
-Algumas entradas compartilham controles e sua disponibilidade depende da forma de conexão do console.
+Algumas entradas compartilham controles e sua disponibilidade depende da forma de conexão da console.
 
-- O sinal PGM é enviado para o rádio via telefone ou computador com Internet.
-- Também está presente no conector **BAL OUT** do painel traseiro.
+- O sinal PGM é enviado ao Estúdio via telefone celular, ou usando computador com Internet. Também se dispõe de uma linha telefônica fixa (POTS), embora hoje seja muito pouco usada.
+- PGM também está presente no conector **BAL OUT** do painel traseiro.
 
-**Controle MIC-3/USB**
+### **Controle MIC-3/USB**
 
-Alterna entre a entrada MIC-3 ou o computador conectado ao USB. Quando a MX2100 é usada conectada a um computador para transmissão via Internet, um microfone **deve ser conectado ao MIC-3**. Nesta condição, o USB não entra na mixagem PGM, mas é ouvido nos fones como retorno direto.
+Gerencia dois sinais de acordo com a conexão da console:
 
-**Controle MIC-4/LIN/Bluetooth**
+- MIC-3 → se a entrada MIC-3 estiver conectada
+- USB → se MIC-3 não estiver conectado.
 
-Gerencia o sinal do microfone incorporado, da entrada de LINE ou do dispositivo Bluetooth; dependendo da condição de trabalho:
+Quando o MX2100 é usado conectado a um computador para transmissão via Internet, um microfone **deve ser conectado ao MIC-3**. Nesta condição, o USB não entra na mixagem PGM e é ouvido nos fones de ouvido como retorno direto.
 
-- Sinal do MIC-4 disponível se **NÃO** for usado USB nem a entrada de linha.
-- Sinal de LINE disponível apenas quando LIN-4 está conectada (anula MIC-4).
-- Retorno Bluetooth disponível na mixagem PGM apenas quando o console está conectado por USB (cenário de transmissão a partir do computador externo).
+### **Controle MIC-4/LIN/Bluetooth**
+
+Gerencia o sinal do microfone incorporado, da entrada de LINHA ou do dispositivo Bluetooth; dependendo da condição de operação:
+
+- Sinal de MIC-4 → disponível se **NÃO** estiver conectado o USB nem a entrada de linha.
+- Sinal de LINE → disponível somente quando a LIN-4 está conectada (anula o MIC-4).
+- Áudio Bluetooth → disponível na mixagem PGM somente quando a console está conectada por USB (cenário de transmissão a partir do computador externo).
+
+<Note>
+  O áudio do Bluetooth está sempre na mixagem dos fones de ouvido. O nível nos fones de ouvido é ajustado a partir do telefone celular.
+</Note>
 
 ## Fones de ouvido
 
-A mixagem dos fones varia conforme o modo de uso:
+Os sinais presentes no mix de fones de ouvido variam conforme o modo de uso:
 
 - **(a) Comunicação telefônica (fixa ou Bluetooth):**
-  - Mixagem PGM: MIC-1, MIC-2, MIC-3 e Line/MIC-4.
-  - Retorno direto da Central (híbrido ou Bluetooth).
-  - Tom de chamada em ligações recebidas.
+  - Mix PGM: MIC-1, MIC-2, MIC-3 e Line/MIC-4.
+  - Retorno direto do Estúdio (híbrido ou Bluetooth).
+  - Tom de ring nas chamadas recebidas.
 - **(b) USB e computador externo com streaming unidirecional:**
-  - Mixagem PGM: MIC-1, MIC-2, USB e Bluetooth (usado para colocar no ar outro celular).
-  - Retorno via USB (não se usa retorno da Central devido ao atraso do streaming).
-- **(c) USB e computador externo com link em tempo real (VoIP):**
-  - Mixagem PGM: MIC-1, MIC-2, MIC-3 e LINE.
-  - Retorno USB (Central).
+  - Mix PGM: MIC-1, MIC-2, USB e Bluetooth (usado para colocar outro telefone celular no ar).
+  - Retorno do USB (mas não é usado como retorno do Estúdio devido ao elevado atraso do streaming).
+- **(c) USB e computador externo com enlace em tempo real (VoIP):**
+  - Mix PGM: MIC-1, MIC-2, MIC-3 e LINE.
+  - Retorno USB (Estúdio).
   - Retorno Bluetooth.
   - Retorno híbrido.
 
 <Note>
-  O jornalista em exteriores ouve a si mesmo através da mixagem de programa.\
-  Não é necessário que o operador na Central retransmita seu sinal.
+  O repórter em exteriores se escuta através do mix de programa.\
+  Não é necessário que o operador no Estúdio reenvie seu sinal.
 </Note>
 
 <Warning>
-  O piso de ruído nos fones aumenta se o híbrido estiver ativo (botão **ON-AIR** pressionado).\
-  Verifique se não está pressionado quando o híbrido não está em uso.
+  O piso de ruído nos fones de ouvido aumenta se o híbrido estiver ativo (botão **ON-AIR** pressionado).\
+  Verificar se não está pressionado quando o híbrido não é utilizado.
 </Warning>
 
 ---
 
 ## Indicador de nível
 
-- Indicador de LED duplo mostra a ação do compressor interno.
+- O indicador de LED duplo mostra a ação do compressor interno.
 - LED verde: nível baixo, sem compressão.
 - LED vermelho: indica compressão.
 - Quanto maior a compressão, maior a intensidade do LED vermelho.
 
 <Note>
-  O nível adequado de trabalho é alcançado quando os picos de sinal ativam ocasionalmente o LED vermelho.
+  O nível adequado de trabalho é alcançado quando os picos de sinal acionam ocasionalmente o LED vermelho.
 </Note>
 
 ---
 
 ### Ação do compressor
 
-A MX2100 incorpora um **compressor + limitador automático**, que mantém constantes os picos de sinal na saída.
+A MX2100 incorpora um **compressor \+ limitador automático**, que mantém constantes os picos de sinal na saída.
 
 - Melhora a relação sinal/ruído.
 - Garante uniformidade nos diferentes canais de transmissão.

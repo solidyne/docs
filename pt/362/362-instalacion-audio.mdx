@@ -2,78 +2,80 @@
 title: "Conexões de áudio"
 description: "Conexões de áudio"
 keywords: ["entradas", "saídas", "USB", "modo HD", "dip-switch"]
-tags: ["processadores", "362", "Audimax 362"]
+tags: ["procesadores", "362", "Audimax 362"]
 translation:
   source_lang: "es"
   target_lang: "pt"
-  status: "draft"
-  version: 0
-  reviewed_by: ""
-  reviewed_at: ""
-  source_hash: "227734ae3959e5656f15c7d976cdca189008c80edb194f4ab943999ea04f181f"
-
+  human_revision: 0
+  reviewed_by: "the holy spirit"
+  reviewed_at: "AAAAMMDD"
 ---
 
 ## Entradas e saídas analógicas
 
 <img
   src="/images/362/362-trasero-audio.png"
-  alt="362 Trasero Audio Pn"
-  title="362 Trasero Audio Pn"
+  alt="362 Traseira Áudio Pn"
+  title="362 Traseira Áudio Pn"
   className="mx-auto"
   style={{ width:"73%" }}
 />
 
 | **Identificador** | **Tipo / Conector**               | **Nível nominal** | **Detalhes**                                                                               |
 | :---------------: | --------------------------------- | :---------------: | ------------------------------------------------------------------------------------------ |
-| **1**             | Entradas balanceadas (XLR fêmea)  | \+4 dBu           | balanceadas eletronicamente <br />600 Ohms                                                 |
-| **2**             | Entradas não balanceadas (RCA)    | –10 dBV aprox.    | Maior ganho, projetadas para sinais mais fracos. Impedância 10 KOhms                      |
+| **1**             | Entradas balanceadas (XLR fêmea) | \+4 dBu           | balanceadas eletronicamente <br />600 Ohms                                                |
+| **2**             | Entradas não balanceadas (RCA)     | –10 dBV aprox.    | Maior ganho, destinadas a sinais mais fracos. Impedância 10 KOhms                     |
 | **3**             | Entrada balanceada estéreo (RJ45) | \+4 dBu           | [Diagramas de pinos e cabos adaptadores para montagem de cabos](/pt/diagramas/RJ45-pinout) |
-| **4**             | Saídas balanceadas (XLR macho)    | \+4 dBu           | balanceadas eletronicamente <br />600 Ohms / 10 KOhms                                      |
+| **4** | Saídas balanceadas (XLR macho) | +4 dBu | balanceadas eletronicamente <br />600 Ohms / 10 KOhms. Entrega o áudio processado com de-ênfase. |
 
 <Info>
-  A conexão para XLR é padrão: malha no **pino 1**, os condutores internos no **2 (sinal \+)** e **3 (sinal –)**
+  A conexão para XLR é padrão: malha ao **pino 1**, os condutores internos a **2 (sinal \+)** e **3 (sinal –)**
 </Info>
 
-## Entrada/saída digital via USB
+## Entrada/saída digital por USB
 
-O modelo **Audimax 362HD/USB** inclui um módulo opcional para enviar e receber áudio através de conexão a um PC com um cabo USB A/B padrão.
+O modelo **Audimax 362HD/USB** inclui um módulo _opcional_ para enviar e receber áudio por meio de conexão a um PC com um cabo USB A/B padrão.
 
-- Ao conectar a um computador com **<sup>Windows©</sup>**, o sistema reconhece automaticamente o processador e instala os drivers necessários.\
-  Não são necessários drivers adicionais.
-- O equipamento é reconhecido como uma **placa de som estéreo**:
+- Ao conectar-se a um computador Windows<sup>©</sup>, o S.O. reconhece automaticamente o processador e instala os drivers necessários.<br />Não são necessários drivers adicionais.
+- O equipamento é reconhecido como uma **placa de áudio estéreo convencional**:
   - Dispositivo de **reprodução USB** → corresponde à **entrada de áudio para o processador**.
   - Dispositivo de **captura USB** → corresponde à **saída de áudio do processador**.
 
-### Sobre a detecção USB
+### Sinal de áudio em USB
 
-- Antes de conectar a porta USB, certifique-se de que o **console e o PC estejam corretamente aterrados** através de plugues de alimentação de três terminais.
+<Card title="Sinal de áudio em USB" type="info">
+   O USB entrega o sinal de áudio processado com de-ênfase, ou seja, o mesmo sinal enviado ao ar via MPX, mas com compensação de pré-ênfase. Equivale a ter o áudio da rádio sintonizada, mas sem a cadeia de transmissão no meio.
+</Card>
+
+### USB e a importância de uma boa conexão de aterramento
+
+- Antes de conectar a porta USB, certificar-se de que a **console e o PC estejam corretamente conectados ao aterramento** por meio de tomadas de alimentação de três terminais.
 
 <Danger>
-  Verifique com um multímetro (escala 25 V AC) entre o chassi do PC e o chassi do console.\
-  A leitura deve ser 0 V. Caso contrário, a entrada USB do processador ou do computador pode ser danificada.
+  Verificar com um multímetro (escala 25 V CA) entre o chassi do PC e o chassi da console.\
+  A leitura deve ser 0 V. Caso contrário, a entrada USB do processador ou do computador poderá ser danificada.
 </Danger>
 
-- Evite mudar os cabos USB de porta, pois o Windows pode realocar a ordem dos dispositivos.
+- Evitar trocar os cabos USB de porta, pois o Windows pode reatribuir a ordem dos dispositivos ou alterar a atribuição no software.
 
 ---
 
 ## Modo HD (High Definition)
 
-O **modo HD** é indicado para aplicações de áudio onde não se utiliza a etapa de codificação estéreo FM (MPX).
+O **modo HD** é indicado para aplicações de áudio nas quais não se utiliza o estágio de codificação estéreo de FM (MPX).
 
 - Emissoras totalmente digitais (HD Radio e streaming).
-- Aplicações de sonorização (pequenas salas, auditórios, centros comerciais).
+- Aplicações de reforço sonoro (pequenas salas, auditórios, centros comerciais).
 
 **Ao comutar para o modo HD:**
 
-- Desativa-se a rede de ênfase FM (e portanto o de-ênfase das saídas de áudio).
+- Desativa-se a rede de pré-ênfase de FM (e, portanto, o de-ênfase das saídas de áudio).
 - Habilita-se um **limitador de ação rápida** nas saídas.
 - Desativam-se as saídas **MPX**.
 
 ### Habilitar modo HD
 
-Para mudar o modo de trabalho é necessário acessar as **micro-chaves internas**, removendo a tampa superior do equipamento.
+Para alterar o modo de operação é necessário acessar os **micro-interruptores internos**, removendo a tampa superior do equipamento.
 
 <img
   src="/images/362/362-instalacion-HD.jpg"
@@ -82,10 +84,10 @@ Para mudar o modo de trabalho é necessário acessar as **micro-chaves internas*
   style={{ width:"41%" }}
 />
 
-- Chaves todas **ON** = Modo FM
-- Chaves todas **OFF** = Modo HD
+- Interruptores todos **ON** = Modo FM
+- Interruptores todos **OFF** = Modo HD
 
-O estado é indicado na frente do equipamento através do LED **"FM"**:
+O estado é indicado na frente do equipamento por meio do LED **“FM”**:
 
 - Aceso = FM
 - Apagado = HD

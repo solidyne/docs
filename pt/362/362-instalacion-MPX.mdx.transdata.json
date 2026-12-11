@@ -1,6 +1,23 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "a7d715feed37f1feb1ebcc3438112949f00a4f9bcf1ccb0d2cb48acd6e5c297b",
-  "sections": []
+  "sections": [
+    {
+      "hash": "fe821dc18ed54a4f8f5d73a251f85b06e32efc11d79e8c337b5a185597a64f76",
+      "translation": "## Cabeamento MPX\n\nO **Audimax 362HD** conta com saída MPX dupla, com ajustes de nível independentes.\\\nIsso permite conectar um segundo transmissor que opere como reserva, ou destiná-lo a um transmissor de uso noturno.\n\n<img\n  src=\"/images/362/362-trasero-mpx.png\"\n  alt=\"362 Trasero Mpx Pn\"\n  title=\"362 Trasero Mpx Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"32%\" }}\n/>\n\n- Os conectores de saída são do tipo **BNC**.\n- Para a conexão MPX deve-se utilizar cabo coaxial de **75 Ohms** (padrão CCTV).\n- O comprimento do cabo não deve ultrapassar **25 metros**.\n\n<Warning>\n  É fundamental manter uma correta distribuição de aterramentos na instalação.\n</Warning>\n\n---",
+      "title": "Cableado MPX",
+      "level": 2
+    },
+    {
+      "hash": "a4dee98ae07d3719baa53ad5e1e9da6e7c3665da77e962df3a83c9f5a0de1def",
+      "translation": "## Pré-ênfase\n\nA pré-ênfase no Audimax 362HD **é fixada em fábrica**, podendo ser escolhida entre 50 µs ou 75 µs.\n\nAo entrar no transmissor via MPX, certifique-se de que a rede de **pré-ênfase** interna do transmissor esteja desativada (resposta plana 20 – 100 kHz).\n\nAs saídas de áudio balanceadas e a porta USB (opcional) fornecem o áudio deênfatizado.\n\n---",
+      "title": "Pre-énfasis",
+      "level": 2
+    },
+    {
+      "hash": "9233e85448c2f0217e47b770ee6b7c4daec102e6960a2b460adcde442b9f635a",
+      "translation": "## Ajuste da modulação a 100 %\n\nA modulação é ajustada variando o nível de saída MPX do equipamento.\\\nRecomenda-se utilizar material de programa com **voz e música forte** (exemplo: pop contemporâneo).\n\n<Steps>\n  <Step title=\"Preparar o sinal de entrada\">\n    - Certifique-se de estar usando as entradas adequadas (BAL/UNBAL) conforme a console.\n    - Ajustar o nível de áudio na console para que atinja **0 VU nos picos**.\n    - Dessa forma, o estágio AGC trabalha em seu ponto de equilíbrio.\n  </Step>\n  <Step title=\"Configurar o processador e o transmissor\">\n    - Colocar todos os controles do processador em **posição central**.\n    - Se o transmissor possuir controle de nível de modulação, levá-lo ao máximo.\n  </Step>\n  <Step title=\"Ajustar a saída MPX\">\n    - Variar o nível de saída MPX do 362HD até obter **75 kHz de desvio (100%)**, medido com um **monitor de modulação FM** ou com o instrumento indicador do transmissor.\n  </Step>\n</Steps>\n\n<Note>\n  Em alguns países são permitidos picos de até **110 % de modulação** de forma não frequente (exemplo: normas FCC dos EUA).\\\n  Os indicadores de modulação do tipo agulha podem mostrar picos maiores que 100 % devido a sobreimpulsos da balística ou a leituras médias de sinal senoidal. Isso não significa que exista sobremodulação real no sistema.\n</Note>\n\nUma vez ajustado o nível de modulação, procede-se a **personalizar o som da emissora** ajustando os controles do Audimax 362HD.\\\nEste processo não afeta o nível de modulação, pois o processador entrega nível de pico constante.",
+      "title": "Ajuste de la modulación al 100 %",
+      "level": 2
+    }
+  ]
 }

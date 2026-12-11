@@ -8,8 +8,8 @@
       "level": 0
     },
     {
-      "hash": "d4d057b9673b01366adbd1af32a6b611c7b73b2b542210a66f53c5048a732f8b",
-      "translation": "### Mobile Phone\n\n- **Via Bluetooth:**\n  1. From the mobile phone, call the radio station.\n  2. Once the connection is established, use the microphones and headphones connected to the MX2100 to communicate with the studio.\n  3. If the radio station calls the journalist, the **ring** is heard in the headphones and the call signal on the mobile phone.\n  4. The call can be accepted from the mobile phone itself or by briefly pressing **# 9** on the console.\n- **Via hands-free cable (deprecated):**\n  1. Place the call from the mobile phone.\n  2. Once connected, press the **PHONE** button on the console.\n  3. Connect the \"hands-free\" cable (already connected to the **Cellular & Phone** input of the MX2100) to the mobile phone's connector.\n  4. From this point on, the conversation is conducted using the console's microphones and headphones.\n\n<Note>\n  To end the communication from a mobile phone, hang up and disconnect using the mobile phone's keypad (refer to the phone's manual).\n</Note>\n\n---",
+      "hash": "12e6c2e7e8309600cd17220fb51a46290b0465df7087c2f10fc93b914c28d451",
+      "translation": "### Mobile Phone\n\n- **Via Bluetooth:**\n  1. It is assumed Bluetooth is turned on and the mobile phone has been [paired with the MX2100](/es/mx2100/mx2100-celular).\n  2. From the mobile phone, call the radio station.\n  3. Once the connection is established, use the microphones and headphones connected to the MX2100 to communicate with the studio.\n  4. If the radio station calls the reporter, the **ring** is heard in the headphones and the call signal on the mobile phone.\n  5. The call can be accepted from the mobile phone itself or by simultaneously pressing **#** and **9** on the console.\n- **Via hands-free cable (deprecated):**\n  1. Place the call from the mobile phone.\n  2. Once connected, press the **PHONE** button on the console.\n  3. Connect the \"hands-free\" cable (already connected to the **Cellular & Phone** input of the MX2100) to the mobile phone's connector.\n  4. From this point on, the dialogue is conducted using the console's microphones and headphones.\n\n<Note>\n  To end the communication from a mobile phone, hang up and disconnect using the mobile phone's keypad (consult the phone's manual).\n</Note>\n\n---",
       "title": "Teléfono celular",
       "level": 3
     },
@@ -26,8 +26,8 @@
       "level": 3
     },
     {
-      "hash": "ddccf23e766017cd135a982e0ebacec6d625afa3562cbf3de637f98a1409452a",
-      "translation": "## Diagram: Bluetooth Mobile Phone Transmission\n\n<img\n  src=\"/images/mx2100/mx2100-diagrama.png\"\n  alt=\"Mx2100 Diagrama Pn\"\n  title=\"Mx2100 Diagrama Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"65%\" }}\n/>\n\n- The console transmits to the Studio using a **mobile phone paired via Bluetooth**.\n- As a transmission backup, a **land line (POTS)** can be connected.\n- The Studio return feed enters, via Bluetooth, directly into the **headphone mix**.\n- The mix of up to **three microphones** and **one line input** (which allows connecting, for example, a portable recorder) is sent on-air.\n\n<Warning>\n  Connecting the line input **disables the internal microphone (MIC-4)**.\n</Warning>",
+      "hash": "29fc38ac7a037772cfaf0e5607a6ae564e26ece4840e6a04317e4aa47d197c0b",
+      "translation": "## Diagram: Bluetooth Mobile Phone Transmission\n\n<img\n  src=\"/images/mx2100/mx2100-diagrama.png\"\n  alt=\"Mx2100 Diagram Pn\"\n  title=\"Mx2100 Diagram Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"65%\" }}\n/>\n\n- The console transmits to the Studios using a **mobile phone paired via Bluetooth**.\n- As a transmission backup, a **land line (POTS)** can be connected.\n- The return feed from the Studios enters, via Bluetooth, directly into the **headphone mix**. The level is adjusted from the phone.\n- The mix of up to **three microphones** and **one line input** (which allows connecting, for example, a portable recorder) is sent on-air.\n\n<Warning>\n  Connecting the line input **disables the internal microphone (MIC-4)**.\n</Warning>",
       "title": "Diagrama: transmisión vía celular Bluetooth",
       "level": 2
     }

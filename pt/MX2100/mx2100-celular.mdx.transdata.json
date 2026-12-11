@@ -1,6 +1,35 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "18594905203aae8a2bf02b6baa5b61ae49a1c77b06b0c7cce6657068169430a2",
-  "sections": []
+  "sections": [
+    {
+      "hash": "88e1e2ffffbd6d895cbf1cd02f9e29865205b971fff8adf56fc94713a461e1f3",
+      "translation": "## Conexão com telefone celular por Bluetooth\n\nA MX2100 suporta a conexão de um telefone celular via **Bluetooth**, para transmissão para estúdios ou para somar um telefone celular à transmissão quando o enlace é feito a partir de um computador externo ou linha telefônica fixa (POTS).\n\n- Compatível com qualquer telefone com Bluetooth.\n- Elimina a dependência de cabos mãos livres, diferentes conforme marca e modelo.\n- Distância máxima: até 5 metros; recomendado: levar o telefone celular junto ao corpo, mas separado do console (bolso da camisa ou cinto no lado oposto).\n- Vantagem: o sinal permanece digital desde o telefone celular até o interior do MX2100, proporcionando melhor qualidade de áudio.\n\n---",
+      "title": "Conexión a celular por Bluetooth",
+      "level": 2
+    },
+    {
+      "hash": "c557b62e3f8cc8ef667651fd72dca127df9612ab32c34f5dcdbf04503d2df6e9",
+      "translation": "### Emparelhar o telefone celular à console\n\nO primeiro emparelhamento deve ser feito apenas uma vez por telefone. A partir daí, a conexão é automática quando o Bluetooth é ativado em ambos os equipamentos.\n\n<Steps>\n  <Step title=\"Desligar o Bluetooth na console\">\n    Verificar se o LED Bluetooth (localizado no teclado DTMF) está apagado.\n\n    - Se piscar em verde a cada 2 segundos → está ligado.\n    - Para desligá-lo: manter pressionadas as teclas **“#” e “9”** até que o LED se apague.\n  </Step>\n  <Step title=\"Ativar o modo de busca na console\">\n    Com o Bluetooth desligado, manter pressionadas **“#” e “9”** por ~10 segundos até que o LED pisque rapidamente alternando entre verde/vermelho.\\\n    Isso indica que a MX2100 entrou em modo de busca.\n  </Step>\n  <Step title=\"Buscar dispositivos no telefone celular\">\n    No telefone, iniciar a busca de dispositivos Bluetooth.\\\n    O procedimento depende do modelo; consulte o manual do telefone celular.\n  </Step>\n  <Step title=\"Selecionar a console\">\n    O telefone exibirá o dispositivo **Solidyne BTM641** (em modelos antigos: BTM751).\n\n    - O ID da MX2100 fica armazenado no telefone celular.\n    - O LED da console muda para verde intermitente lento (um piscar a cada 2 segundos), indicando conexão ativa.\n  </Step>\n</Steps>\n\n<Warning>\n  O Bluetooth é ligado mantendo “#” e “9” (ou qualquer combinação entre as linhas 3 e 4) por ~5 segundos, soltando ao acender o LED verde.\n\n  - Verde lento = ligado.\n  - Verde/vermelho rápido = modo de busca.\n</Warning>\n\n<Note>\n  Em alguns telefones, após detectar o dispositivo é necessário pressionar **“conectar”** para que ele fique ativo. Outros o ativam automaticamente.\n</Note>\n\n---",
+      "title": "Vincular el celular a la consola",
+      "level": 3
+    },
+    {
+      "hash": "4b9336fbac9972babfc827cca4b4daef042d6654c7d7698b520ba6ae8005d27c",
+      "translation": "### Reconectar dispositivo emparelhado\n\nPara reconectar um telefone celular previamente emparelhado:\n\n<Steps>\n  <Step title=\"Ligar Bluetooth na console\">\n    Pressionar **“#” e “9”** até que o LED acenda em verde (aprox. 5 segundos).\n  </Step>\n  <Step title=\"Ligar Bluetooth no telefone celular\">\n    Quando o telefone celular confirmar a conexão, já está pronto para operar.\\\n    Ao fazer ou receber chamadas, o áudio é enviado para a console.\n  </Step>\n</Steps>\n\n<Note>\n  Em alguns telefones, a reconexão não é automática e o dispositivo **Solidyne BTM641** deve ser selecionado manualmente na lista de equipamentos Bluetooth.\n</Note>\n\n---",
+      "title": "Re-conectar dispositivo vinculado",
+      "level": 3
+    },
+    {
+      "hash": "80e8e121885b9a7d06e5982e0eb34ac2bbe6796163768ac685b6024e4976cc5a",
+      "translation": "### Ajuste do volume\n\n- Ajuste o volume de Bluetooth no telefone celular ao **máximo**, para obter a melhor relação sinal/ruído.\n- O ajuste deve ser feito **durante uma chamada** via Bluetooth.\n- O volume do telefone é independente do volume de Bluetooth.\n- O valor fica armazenado na memória do telefone celular.\n- Se você trocar de telefone, deverá reajustar o nível ao máximo.\n\n<Warning>\n  Se o volume for ajustado sem estar em uma chamada Bluetooth, apenas o volume do alto-falante do telefone é alterado, **não** o do Bluetooth.\n</Warning>\n\n---",
+      "title": "Ajuste del volumen",
+      "level": 3
+    },
+    {
+      "hash": "23cf0953ccd4ccf9f8b8b24778e86194b5824e74b0b3c42728d4768d29d82c14",
+      "translation": "### Desligar Bluetooth na console\n\nPara evitar consumo de bateria quando não estiver em uso, desligue o Bluetooth mantendo pressionadas **“#” e “9”** até que o LED se apague completamente.\n\n---\n\n<Accordion title=\"Conexão a telefone celular por cabo (obsoleto)\" icon=\"mobile\">\n  O conector **RJ-11 “Cellular&Phone”** permite conectar um telefone celular por meio de um acessório **viva-voz**.\n\n  - É utilizado como backup do enlace do computador externo, especialmente quando o Bluetooth está em uso para enviar ao ar outro telefone celular.\n  - O telefone celular transmite ao MX2100 os sinais de microfone (ponta do miniplug) e de alto-falante (anel).\n  - A console envia o sinal de programa ao telefone celular, que o retransmite para a rádio.\n  - O retorno da rádio chega ao telefone celular e, de lá, à console, integrando-se à mixagem dos fones de ouvido (STUDIO).\n  - Enquanto este conector estiver em uso, o microfone e o alto-falante do telefone celular ficam desconectados.\n\n  <img\n    src=\"/images/mx2100/mx2100-manos-libres.jpg\"\n    alt=\"Mx2100 Viva-Voz Jp\"\n    title=\"Mx2100 Viva-Voz Jp\"\n    className=\"mx-auto\"\n    style={{ width:\"53%\" }}\n  />\n  <Note>\n    O cabo de conexão varia conforme a marca e o modelo do telefone celular. É necessário adquirir o acessório “viva-voz” específico para cada telefone e seguir a documentação do fabricante.\n  </Note>\n  \n</Accordion>",
+      "title": "Apagar Bluetooth en la consola",
+      "level": 3
+    }
+  ]
 }

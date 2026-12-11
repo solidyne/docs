@@ -1,0 +1,47 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "duration_sec": "229.71",
+  "results": {
+    "en": {
+      "translated": 19,
+      "skipped": 0,
+      "errors": 0,
+      "total": 19,
+      "skippedReviewed": 0,
+      "forcedUpdates": 0,
+      "totalSections": 94,
+      "translatedSections": 0,
+      "reusedSections": 93,
+      "failedSections": 0,
+      "migratedFiles": 0,
+      "linkLocalization": {
+        "filesChanged": 0,
+        "linksChanged": 0,
+        "anchorsChanged": 0,
+        "warnings": []
+      }
+    },
+    "pt": {
+      "translated": 3,
+      "skipped": 16,
+      "errors": 0,
+      "total": 19,
+      "skippedReviewed": 0,
+      "forcedUpdates": 0,
+      "totalSections": 16,
+      "translatedSections": 0,
+      "reusedSections": 15,
+      "failedSections": 0,
+      "migratedFiles": 0,
+      "linkLocalization": {
+        "filesChanged": 0,
+        "linksChanged": 0,
+        "anchorsChanged": 0,
+        "warnings": []
+      }
+    }
+  },
+  "skipped_reviewed": 0,
+  "forced_updates": 0,
+  "migrated_files": 0
+}

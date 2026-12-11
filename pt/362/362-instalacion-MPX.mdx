@@ -2,20 +2,19 @@
 title: "Conexão por MPX"
 description: "Saída multiplexada (MPX) e ajuste de modulação."
 keywords: ["MPX", "pré-ênfase", "modulação", "AGC", "transmissor"]
-tags: ["processadores", "362", "Audimax 362"]
+tags: ["procesadores", "362", "Audimax 362"]
 translation:
   source_lang: "es"
   target_lang: "pt"
-  status: "draft"
-  version: 0
-  reviewed_by: ""
-  reviewed_at: ""
-  source_hash: "a7d715feed37f1feb1ebcc3438112949f00a4f9bcf1ccb0d2cb48acd6e5c297b"
-
+  human_revision: 0
+  reviewed_by: "the holy spirit"
+  reviewed_at: "AAAAMMDD"
 ---
 
-O **Audimax 362HD** possui saída MPX dupla, com ajustes de nível independentes.\
-Isso permite conectar um segundo transmissor que opere como backup, ou destiná-lo a um transmissor para uso noturno.
+## Cabeamento MPX
+
+O **Audimax 362HD** conta com saída MPX dupla, com ajustes de nível independentes.\
+Isso permite conectar um segundo transmissor que opere como reserva, ou destiná-lo a um transmissor de uso noturno.
 
 <img
   src="/images/362/362-trasero-mpx.png"
@@ -27,30 +26,37 @@ Isso permite conectar um segundo transmissor que opere como backup, ou destiná-
 
 - Os conectores de saída são do tipo **BNC**.
 - Para a conexão MPX deve-se utilizar cabo coaxial de **75 Ohms** (padrão CCTV).
-- O comprimento do cabo não deve exceder **25 metros**.
+- O comprimento do cabo não deve ultrapassar **25 metros**.
 
 <Warning>
-  É fundamental manter uma correta distribuição de terras.
+  É fundamental manter uma correta distribuição de aterramentos na instalação.
 </Warning>
 
-<Note>
-  Quando conectar ao transmissor pela entrada MPX, certifique-se de que a rede de pré-ênfase interna do transmissor esteja desativada (resposta plana 20 – 100 kHz).
-  O pré-ênfase no Audimax 362HD é configurado na fábrica, podendo-se escolher entre 50 µs ou 75 µs.
-</Note>
+---
 
-## Ajuste da modulação a 100%
+## Pré-ênfase
+
+A pré-ênfase no Audimax 362HD **é fixada em fábrica**, podendo ser escolhida entre 50 µs ou 75 µs.
+
+Ao entrar no transmissor via MPX, certifique-se de que a rede de **pré-ênfase** interna do transmissor esteja desativada (resposta plana 20 – 100 kHz).
+
+As saídas de áudio balanceadas e a porta USB (opcional) fornecem o áudio deênfatizado.
+
+---
+
+## Ajuste da modulação a 100 %
 
 A modulação é ajustada variando o nível de saída MPX do equipamento.\
 Recomenda-se utilizar material de programa com **voz e música forte** (exemplo: pop contemporâneo).
 
 <Steps>
   <Step title="Preparar o sinal de entrada">
-    - Certifique-se de estar usando as entradas adequadas (BAL/UNBAL) de acordo com o console.
-    - Ajustar o nível de áudio no console para que alcance **0 VU nos picos**.
-    - Desta forma, o estágio AGC trabalha em seu ponto de equilíbrio.
+    - Certifique-se de estar usando as entradas adequadas (BAL/UNBAL) conforme a console.
+    - Ajustar o nível de áudio na console para que atinja **0 VU nos picos**.
+    - Dessa forma, o estágio AGC trabalha em seu ponto de equilíbrio.
   </Step>
-  <Step title="Configurar o processador e transmissor">
-    - Colocar todos os controles do processador na **posição central**.
+  <Step title="Configurar o processador e o transmissor">
+    - Colocar todos os controles do processador em **posição central**.
     - Se o transmissor possuir controle de nível de modulação, levá-lo ao máximo.
   </Step>
   <Step title="Ajustar a saída MPX">
@@ -59,9 +65,9 @@ Recomenda-se utilizar material de programa com **voz e música forte** (exemplo:
 </Steps>
 
 <Note>
-  Em alguns países são permitidos picos de até **110% de modulação** de forma não frequente (exemplo: normas FCC dos EUA).\
-  Os indicadores de modulação do tipo agulha podem mostrar picos maiores que 100% devido a sobreimpulsos da balística ou a leituras médias de sinal senoidal. Isto não significa que exista sobremodulação real no sistema.
+  Em alguns países são permitidos picos de até **110 % de modulação** de forma não frequente (exemplo: normas FCC dos EUA).\
+  Os indicadores de modulação do tipo agulha podem mostrar picos maiores que 100 % devido a sobreimpulsos da balística ou a leituras médias de sinal senoidal. Isso não significa que exista sobremodulação real no sistema.
 </Note>
 
 Uma vez ajustado o nível de modulação, procede-se a **personalizar o som da emissora** ajustando os controles do Audimax 362HD.\
-Este processo não afeta o nível de modulação, já que o processador entrega nível de pico constante.
+Este processo não afeta o nível de modulação, pois o processador entrega nível de pico constante.

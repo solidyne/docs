@@ -2,21 +2,27 @@
   "human_revision": 0,
   "sections": [
     {
-      "hash": "b60441e078351deee7e292ef08742a85f45475df41107f80a861722da4620136",
-      "translation": "## Analog Inputs and Outputs\n\n<img\n  src=\"/images/362/362-trasero-audio.png\"\n  alt=\"362 Trasero Audio Pn\"\n  title=\"362 Trasero Audio Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"73%\" }}\n/>\n\n| **Identifier** | **Type / Connector**               | **Nominal Level** | **Details**                                                                               |\n| :---------------: | --------------------------------- | :---------------: | ------------------------------------------------------------------------------------------ |\n| **1**             | Balanced inputs (female XLR) | \\+4 dBu           | Electronically balanced <br />600 Ohms                                                |\n| **2**             | Unbalanced inputs (RCA)     | –10 dBV approx.    | Higher gain, intended for weaker signals. Impedance 10 KOhms                     |\n| **3**             | Balanced stereo input (RJ45) | \\+4 dBu           | [Pin diagrams and adapter cables for cable assembly](/en/diagramas/RJ45-pinout) |\n| **4**             | Balanced outputs (male XLR)   | \\+4 dBu           | Electronically balanced <br />600 Ohms / 10 KOhms                                     |\n\n<Info>\n  The XLR connection is standard: shield to **pin 1**, inner conductors to **2 (signal \\+)** and **3 (signal –)**\n</Info>",
+      "hash": "0644d9814160b7a0c7320e0da50e091b7b0d946dbeeb0b106078e7d3767066af",
+      "translation": "## Analog inputs and outputs\n\n<img\n  src=\"/images/362/362-trasero-audio.png\"\n  alt=\"362 Rear Audio Pn\"\n  title=\"362 Rear Audio Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"73%\" }}\n/>\n\n| **Identifier** | **Type / Connector**               | **Nominal level** | **Details**                                                                               |\n| :---------------: | --------------------------------- | :---------------: | ------------------------------------------------------------------------------------------ |\n| **1**             | Balanced inputs (female XLR) | \\+4 dBu           | electronically balanced <br />600 Ohms                                                |\n| **2**             | Unbalanced inputs (RCA)     | –10 dBV approx.    | Higher gain, intended for weaker signals. Impedance 10 KOhms                     |\n| **3**             | Balanced stereo input (RJ45) | \\+4 dBu           | [Pinout diagrams and adapter cables for cable assembly](/es/diagramas/RJ45-pinout) |\n| **4** | Balanced outputs (male XLR) | +4 dBu | electronically balanced <br />600 Ohms / 10 KOhms. Delivers the processed de-emphasized audio. |\n\n<Info>\n  The XLR connection is standard: shield to **pin 1**, internal conductors to **2 (signal \\+)** and **3 (signal –)**\n</Info>",
       "title": "Entradas y salidas analógicas",
       "level": 2
     },
     {
-      "hash": "2a7df0d614f8da0cf1a325888602a33d2c390caf28d59655b6ae1a51e3ecdb6f",
-      "translation": "## Digital Input/Output via USB\n\nThe **Audimax 362HD/USB** model includes an optional module for sending and receiving audio via a standard USB A/B cable connection to a PC.\n\n- When connected to a **<sup>Windows©</sup>** computer, the system automatically recognizes the processor and installs the necessary drivers.\\\n  No additional drivers are required.\n- The unit is recognized as a **stereo audio card**:\n  - **USB playback device** → corresponds to the **audio input to the processor**.\n  - **USB capture device** → corresponds to the **audio output from the processor**.",
+      "hash": "3170c0637fba93bdfb4b62da8cf9477e69329bc04ed57829496eba9f1018e738",
+      "translation": "## Digital input/output via USB\n\nThe **Audimax 362HD/USB** model includes an _optional_ module for sending and receiving audio by connecting to a PC with a standard USB A/B cable.\n\n- When connected to a Windows<sup>©</sup> computer, the OS automatically recognizes the processor and installs the necessary drivers.<br />No additional drivers are required.\n- The unit is recognized as a **conventional stereo sound card**:\n  - **USB playback** device → corresponds to the **audio input to the processor**.\n  - **USB capture** device → corresponds to the **audio output from the processor**.",
       "title": "Entrada/salida digital por USB",
       "level": 2
     },
     {
-      "hash": "eec170c4644af49a8bd85cb4c83c7556214ebaee06a573f874270f7f326ac0a7",
-      "translation": "### About USB Detection\n\n- Before connecting the USB port, ensure that the **console and the PC are properly grounded** through three-prong power plugs.\n\n<Danger>\n  Verify with a tester (25 V AC scale) between the PC chassis and the console chassis.\\\n  The reading should be 0 V. Otherwise, the USB input of the processor or the computer could be damaged.\n</Danger>\n\n- Avoid changing USB port cables, as Windows may reassign the order of devices.\n\n---",
-      "title": "Sobre la detección USB",
+      "hash": "d2bbf4a7012dc604faea33d5fc6c9ba3c0e69c949d1e0135b23ca71db22185d2",
+      "translation": "### Audio signal on USB\n\n<Card title=\"Audio signal on USB\" type=\"info\">\n   USB delivers the processed, de-emphasized audio signal, that is, the same signal sent on-air via MPX, but with pre-emphasis compensation. It is equivalent to having the audio of a tuned radio receiver, but without the transmission chain in between.\n</Card>",
+      "title": "Señal de audio en USB",
+      "level": 3
+    },
+    {
+      "hash": "82908f1bc0e5dd05e29b96d78b6074a26db9a9dd5c0d1dcefa0ac3fab390e87e",
+      "translation": "### USB and the importance of a good ground connection\n\n- Before connecting the USB port, make sure that the **console and the PC are properly grounded** through three-prong power plugs.\n\n<Danger>\n  Check with a tester (25 V AC scale) between the PC chassis and the console chassis.\\\n  The reading must be 0 V. Otherwise, the USB input of the audio processor or the computer could be damaged.\n</Danger>\n\n- Avoid switching the USB cables between ports, as Windows may reassign the order of the devices or alter the assignment in the software.\n\n---",
+      "title": "USB y la importancia de una buena conexión a tierra",
       "level": 3
     },
     {
@@ -26,8 +32,8 @@
       "level": 2
     },
     {
-      "hash": "421c7403d778d8ad2add13d75e41a9c9c88150b0ee04c27aac3cb3998b488013",
-      "translation": "### Enable HD Mode\n\nTo change the operating mode, it is necessary to access the **internal micro-switches** by removing the top cover of the unit.\n\n<img\n  src=\"/images/362/362-instalacion-HD.jpg\"\n  alt=\"362 Installation HD Jp\"\n  title=\"362 Installation HD Jp\"\n  style={{ width:\"41%\" }}\n/>\n\n- All switches **ON** = FM Mode\n- All switches **OFF** = HD Mode\n\nThe status is indicated on the front panel by the **“FM”** LED:\n\n- Lit = FM\n- Off = HD\n\n<Info>\n  The unit is factory-configured in **FM mode**.\n</Info>",
+      "hash": "dd7697be4ac39b0de1d3f1e260045446034cb1cf83104b96ae5949af87bc64f3",
+      "translation": "### Enabling HD mode\n\nTo change the operating mode, you must access the **internal micro-switches** by removing the top cover of the unit.\n\n<img\n  src=\"/images/362/362-instalacion-HD.jpg\"\n  alt=\"362 Instalacion HD Jp\"\n  title=\"362 Instalacion HD Jp\"\n  style={{ width:\"41%\" }}\n/>\n\n- Switches all **ON** = FM mode\n- Switches all **OFF** = HD mode\n\nThe status is indicated on the front of the unit by the **\"FM\"** LED:\n\n- Lit = FM\n- Off = HD\n\n<Info>\n  From the factory, the unit is configured in **FM mode**.\n</Info>",
       "title": "Habilitar modo HD",
       "level": 3
     }

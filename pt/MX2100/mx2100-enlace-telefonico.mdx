@@ -1,72 +1,69 @@
 ---
 title: "Enlace telefônico"
-description: "Comunicação com o Estúdio via telefone celular ou linha fixa."
-keywords: ["linha terrestre", "bluetooth"]
-tags: ["consolas portáteis", "exteriores", "MX2100"]
+description: "Comunicação com o Estúdio via telefone celular ou linha telefônica fixa (POTS)."
+keywords: ["linha telefônica fixa (POTS)", "bluetooth"]
+tags: ["consolas portátiles", "exteriores", "MX2100"]
 translation:
   source_lang: "es"
   target_lang: "pt"
-  status: "draft"
-  version: 0
-  reviewed_by: ""
-  reviewed_at: ""
-  source_hash: "ef66dd921f3e09682604c247f820ee84da6702b0ceec9d4198705ff2093393f2"
-
+  human_revision: 0
+  reviewed_by: "the holy spirit"
+  reviewed_at: "AAAAMMDD"
 ---
 
-A comunicação é realizada a partir do telefone conectado à consola, seja linha terrestre ou celular.\
+A comunicação é feita a partir do telefone conectado à console, seja linha telefônica fixa (POTS) ou telefone celular.\
 A seguir, descreve-se a operação para ambos os casos.
-
 
 ### Telefone celular
 
 - **Via Bluetooth:**
-  1. Do celular, ligar para a rádio.
-  2. Uma vez estabelecida a comunicação, usar os microfones e fones de ouvido conectados à MX2100 para dialogar com o Estúdio.
-  3. Se a rádio ligar para o jornalista, ouve-se o **ring** nos fones de ouvido e o sinal de chamada no celular.
-  4. A chamada pode ser atendida pelo próprio celular ou pressionando brevemente **# 9** na consola.
+  1. Assume-se que o Bluetooth está ligado e o celular foi [emparelhado com a MX2100](/pt/mx2100/mx2100-celular).
+  1. Do telefone celular, ligar para a rádio.
+  2. Uma vez estabelecida a comunicação, usar os microfones e fones de ouvido conectados à MX2100 para dialogar com os Estúdios.
+  3. Se a rádio ligar para o jornalista, o **ring** é ouvido nos fones de ouvido e o sinal de chamada no celular.
+  4. A chamada pode ser aceita no próprio telefone celular ou pressionando simultaneamente **#** e **9** na console.
 - **Via cabo viva-voz (em desuso):**
-  1. Realizar a chamada do celular.
-  2. Uma vez estabelecida, pressionar o botão **PHONE** na consola.
-  3. Conectar o cabo “viva-voz” (já conectado à entrada **Cellular & Phone** da MX2100) ao conector do celular.
-  4. A partir desse momento, o diálogo é feito usando os microfones e fones de ouvido da consola.
+  1. Realizar a chamada a partir do telefone celular.
+  2. Uma vez estabelecida, pressionar o botão **PHONE** na console.
+  3. Conectar o cabo viva-voz (já conectado à entrada **Cellular & Phone** da MX2100) ao conector do celular.
+  4. A partir deste momento, o diálogo é feito usando os microfones e fones de ouvido da console.
 
 <Note>
-  Para finalizar a comunicação a partir de um telefone celular, desligar e desconectar usando o teclado do celular (consultar manual do telefone).
+  Para finalizar a comunicação a partir de um telefone celular, encerrar e desconectar usando o teclado do celular (consultar o manual do telefone).
 </Note>
 
 ---
 
-### Linha terrestre
+### Linha telefônica fixa (POTS)
 
-1. Pressionar o botão **PHONE** para pegar a linha.
-2. Discar o número da rádio usando o teclado DTMF da consola.
+1. Pressionar o botão **PHONE** para tomar a linha.
+2. Discar o número da rádio usando o teclado DTMF da console.
 3. Uma vez estabelecida a comunicação:
-   - Falar a partir dos microfones conectados à MX2100.
+   - Falar pelos microfones conectados à MX2100.
    - Ouvir o Estúdio nos fones de ouvido.
-   - O sinal de programa (saída da consola) é enviado para a rádio através da linha.
-4. Para finalizar a comunicação: pressionar novamente o botão **PHONE**, que ficará na posição para fora, cortando a chamada.
+   - O sinal de programa (saída da console) é enviado à rádio através da linha.
+4. Para finalizar a comunicação: pressionar novamente o botão **PHONE**, que ficará na posição para fora, encerrando a chamada.
 5. Em chamadas recebidas da rádio:
    - O **RING** de chamada é ouvido nos fones de ouvido.
-   - A chamada é atendida diretamente da consola.
+   - A chamada é atendida diretamente da console.
 
 ---
 
 ### Se a comunicação for interrompida...
 
 - **Telefone celular:**
-  - O próprio celular encerra a chamada.
-  - O operador da MX2100 pode esperar que a rádio ligue novamente e atender pelo celular, ou pressionar **# 9** na consola para atender.
+  - O próprio telefone celular encerra a chamada.
+  - O operador da MX2100 pode aguardar que a rádio ligue novamente e atender pelo celular, ou pressionar **# 9** na console para atender.
   - O enlace com a rádio é restabelecido.
-- **Linha terrestre:**
-  - Se a chamada for cortada, soltar o botão **ON-AIR** para iniciar ou receber a nova comunicação.
+- **Linha telefônica fixa (POTS):**
+  - Se a chamada cair, solte o botão **ON-AIR** para iniciar ou receber a nova comunicação.
   - Em caso de chamada recebida da rádio:
     - Ouve-se o **RING** nos fones de ouvido.
-    - Atender diretamente da consola pressionando **ON-AIR**.
+    - Atenda diretamente da console pressionando **ON-AIR**.
 
 ---
 
-## Diagrama: transmissão via celular Bluetooth
+## Diagrama: transmissão via telefone celular Bluetooth
 
 <img
   src="/images/mx2100/mx2100-diagrama.png"
@@ -76,10 +73,10 @@ A seguir, descreve-se a operação para ambos os casos.
   style={{ width:"65%" }}
 />
 
-- A consola transmite para o Estúdio usando um **celular vinculado por Bluetooth**.
-- Como backup da transmissão, pode-se conectar uma **linha terrestre**.
-- O retorno do Estúdio entra, por Bluetooth, diretamente na **mixagem de fones de ouvido**.
-- É enviado ao ar a mixagem de até **três microfones** e **uma entrada de linha** (que permite conectar, por exemplo, um gravador portátil).
+- A console transmite para os Estúdios usando um **telefone celular emparelhado por Bluetooth**.
+- Como backup da transmissão, pode-se conectar uma **linha telefônica fixa (POTS)**.
+- O retorno dos Estúdios entra, por Bluetooth, diretamente na **mixagem de fones de ouvido**. O nível é ajustado pelo telefone.
+- É enviada ao ar a mixagem de até **três microfones** e **uma entrada de linha** (que permite conectar, por exemplo, um gravador portátil).
 
 <Warning>
   A conexão da entrada de linha **anula o microfone interno (MIC-4)**.

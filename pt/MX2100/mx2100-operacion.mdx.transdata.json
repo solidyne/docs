@@ -1,6 +1,59 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "32086199d769633ffffbad21952c1d8b2832f68cde166182a9c44e5724d4c4b5",
-  "sections": []
+  "sections": [
+    {
+      "hash": "8d94cf388d6701a56606354df07f16ed235d0a725c89f40930cf0039bcc07b62",
+      "translation": "<img\n  src=\"/images/mx2100/mx2100-frente.png\"\n  alt=\"Mx2100 Frente Pn\"\n  title=\"Mx2100 Frente Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"71%\" }}\n/>",
+      "title": "Whole file",
+      "level": 0
+    },
+    {
+      "hash": "c04a3e8b2b38c86cf70ed7fd24587c28ae12c770a9ba65651bfa9c84b254edc8",
+      "translation": "## Painel frontal",
+      "title": "Panel frontal",
+      "level": 2
+    },
+    {
+      "hash": "160f07419b83db7d8ef0ead190da4d049bff05306aeff846a5c76e66c02b73dd",
+      "translation": "### Acionamento\n\nO equipamento é ligado pressionando o botão **ON**, esteja ele conectado ao carregador ou funcionando com a bateria interna.\n\n<Note>\n  Quando a unidade está conectada por USB, ao carregador ou a um computador, o LED indicador de carga (**CHG**) permanece aceso mesmo com a console desligada.\\\n  Autonomia da bateria: 16 horas em uso contínuo.\\\n  Tempo de carga total: 12 horas.\\\n  O sistema de carga reduz automaticamente a corrente quando atinge 100 %, portanto pode permanecer conectada indefinidamente.\n</Note>\n\n<Warning>\n  Lembre-se de desligar a console após o uso para evitar consumo desnecessário de bateria.\n</Warning>\n\n---",
+      "title": "Encendido",
+      "level": 3
+    },
+    {
+      "hash": "8acdd4819f5579528e22881ead59a6734479ec3d929eeffc51f51a4b28cfe870",
+      "translation": "## Console de programa\n\nO sinal de programa (**PGM**) é gerado a partir da soma das fontes: **MIC-1, MIC-2, MIC-3, MIC-4 (incorporado), LINE, Bluetooth e USB**.\\\nAlgumas entradas compartilham controles e sua disponibilidade depende da forma de conexão da console.\n\n- O sinal PGM é enviado ao Estúdio via telefone celular, ou usando computador com Internet. Também se dispõe de uma linha telefônica fixa (POTS), embora hoje seja muito pouco usada.\n- PGM também está presente no conector **BAL OUT** do painel traseiro.",
+      "title": "Mezclador de programa",
+      "level": 2
+    },
+    {
+      "hash": "abbc7c145e84dd44d860ae41a48bd0f2f9b42b91a323c4792f27e8d1d0ca4bfe",
+      "translation": "### **Controle MIC-3/USB**\n\nGerencia dois sinais de acordo com a conexão da console:\n\n- MIC-3 → se a entrada MIC-3 estiver conectada\n- USB → se MIC-3 não estiver conectado.\n\nQuando o MX2100 é usado conectado a um computador para transmissão via Internet, um microfone **deve ser conectado ao MIC-3**. Nesta condição, o USB não entra na mixagem PGM e é ouvido nos fones de ouvido como retorno direto.",
+      "title": "**Control MIC-3/USB**",
+      "level": 3
+    },
+    {
+      "hash": "4f9a989f7e794a86199e6627d2ee2c93653490eeaf2fd1652d68a8fa9e58bbf6",
+      "translation": "### **Controle MIC-4/LIN/Bluetooth**\n\nGerencia o sinal do microfone incorporado, da entrada de LINHA ou do dispositivo Bluetooth; dependendo da condição de operação:\n\n- Sinal de MIC-4 → disponível se **NÃO** estiver conectado o USB nem a entrada de linha.\n- Sinal de LINE → disponível somente quando a LIN-4 está conectada (anula o MIC-4).\n- Áudio Bluetooth → disponível na mixagem PGM somente quando a console está conectada por USB (cenário de transmissão a partir do computador externo).\n\n<Note>\n  O áudio do Bluetooth está sempre na mixagem dos fones de ouvido. O nível nos fones de ouvido é ajustado a partir do telefone celular.\n</Note>",
+      "title": "**Control MIC-4/LIN/Bluetooth**",
+      "level": 3
+    },
+    {
+      "hash": "47db27bb26c5c146f69a31d2e662c8c13e9702a61df1d620f261bdf28ea007fa",
+      "translation": "## Fones de ouvido\n\nOs sinais presentes no mix de fones de ouvido variam conforme o modo de uso:\n\n- **(a) Comunicação telefônica (fixa ou Bluetooth):**\n  - Mix PGM: MIC-1, MIC-2, MIC-3 e Line/MIC-4.\n  - Retorno direto do Estúdio (híbrido ou Bluetooth).\n  - Tom de ring nas chamadas recebidas.\n- **(b) USB e computador externo com streaming unidirecional:**\n  - Mix PGM: MIC-1, MIC-2, USB e Bluetooth (usado para colocar outro telefone celular no ar).\n  - Retorno do USB (mas não é usado como retorno do Estúdio devido ao elevado atraso do streaming).\n- **(c) USB e computador externo com enlace em tempo real (VoIP):**\n  - Mix PGM: MIC-1, MIC-2, MIC-3 e LINE.\n  - Retorno USB (Estúdio).\n  - Retorno Bluetooth.\n  - Retorno híbrido.\n\n<Note>\n  O repórter em exteriores se escuta através do mix de programa.\\\n  Não é necessário que o operador no Estúdio reenvie seu sinal.\n</Note>\n\n<Warning>\n  O piso de ruído nos fones de ouvido aumenta se o híbrido estiver ativo (botão **ON-AIR** pressionado).\\\n  Verificar se não está pressionado quando o híbrido não é utilizado.\n</Warning>\n\n---",
+      "title": "Auriculares",
+      "level": 2
+    },
+    {
+      "hash": "a02e78ed5d4bc6a405d9354ac07ab83710d6d21a8a5956ff7f1fffa8ce8031fa",
+      "translation": "## Indicador de nível\n\n- O indicador de LED duplo mostra a ação do compressor interno.\n- LED verde: nível baixo, sem compressão.\n- LED vermelho: indica compressão.\n- Quanto maior a compressão, maior a intensidade do LED vermelho.\n\n<Note>\n  O nível adequado de trabalho é alcançado quando os picos de sinal acionam ocasionalmente o LED vermelho.\n</Note>\n\n---",
+      "title": "Indicador de nivel",
+      "level": 2
+    },
+    {
+      "hash": "fc232db5c1550731eb1f7e84c01a64d925e0911e4547c989c3f3ab3a44d3d032",
+      "translation": "### Ação do compressor\n\nA MX2100 incorpora um **compressor \\+ limitador automático**, que mantém constantes os picos de sinal na saída.\n\n- Melhora a relação sinal/ruído.\n- Garante uniformidade nos diferentes canais de transmissão.",
+      "title": "Acción del compresor",
+      "level": 3
+    }
+  ]
 }

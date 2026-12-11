@@ -1,6 +1,35 @@
 {
-  "version": 1,
   "human_revision": 0,
-  "source_hash": "ef66dd921f3e09682604c247f820ee84da6702b0ceec9d4198705ff2093393f2",
-  "sections": []
+  "sections": [
+    {
+      "hash": "ce8eab307323f881fd04c294dc16e6d5a4713b1f9b245a2eb5816603f93a1808",
+      "translation": "A comunicação é feita a partir do telefone conectado à console, seja linha telefônica fixa (POTS) ou telefone celular.\\\nA seguir, descreve-se a operação para ambos os casos.",
+      "title": "Whole file",
+      "level": 0
+    },
+    {
+      "hash": "12e6c2e7e8309600cd17220fb51a46290b0465df7087c2f10fc93b914c28d451",
+      "translation": "### Telefone celular\n\n- **Via Bluetooth:**\n  1. Assume-se que o Bluetooth está ligado e o celular foi [emparelhado com a MX2100](/es/mx2100/mx2100-celular).\n  1. Do telefone celular, ligar para a rádio.\n  2. Uma vez estabelecida a comunicação, usar os microfones e fones de ouvido conectados à MX2100 para dialogar com os Estúdios.\n  3. Se a rádio ligar para o jornalista, o **ring** é ouvido nos fones de ouvido e o sinal de chamada no celular.\n  4. A chamada pode ser aceita no próprio telefone celular ou pressionando simultaneamente **#** e **9** na console.\n- **Via cabo viva-voz (em desuso):**\n  1. Realizar a chamada a partir do telefone celular.\n  2. Uma vez estabelecida, pressionar o botão **PHONE** na console.\n  3. Conectar o cabo viva-voz (já conectado à entrada **Cellular & Phone** da MX2100) ao conector do celular.\n  4. A partir deste momento, o diálogo é feito usando os microfones e fones de ouvido da console.\n\n<Note>\n  Para finalizar a comunicação a partir de um telefone celular, encerrar e desconectar usando o teclado do celular (consultar o manual do telefone).\n</Note>\n\n---",
+      "title": "Teléfono celular",
+      "level": 3
+    },
+    {
+      "hash": "c4088f49c9e2e2e28e15c72df58c57c370b198d9fe9343468bc9c4c99a1a0b63",
+      "translation": "### Linha telefônica fixa (POTS)\n\n1. Pressionar o botão **PHONE** para tomar a linha.\n2. Discar o número da rádio usando o teclado DTMF da console.\n3. Uma vez estabelecida a comunicação:\n   - Falar pelos microfones conectados à MX2100.\n   - Ouvir o Estúdio nos fones de ouvido.\n   - O sinal de programa (saída da console) é enviado à rádio através da linha.\n4. Para finalizar a comunicação: pressionar novamente o botão **PHONE**, que ficará na posição para fora, encerrando a chamada.\n5. Em chamadas recebidas da rádio:\n   - O **RING** de chamada é ouvido nos fones de ouvido.\n   - A chamada é atendida diretamente da console.\n\n---",
+      "title": "Línea terrestre",
+      "level": 3
+    },
+    {
+      "hash": "13a3dd37b947a83ecf6e0980aacbf0b2a71a50d0449e0ca054dcbd93a7e0ddb2",
+      "translation": "### Se a comunicação for interrompida...\n\n- **Telefone celular:**\n  - O próprio telefone celular encerra a chamada.\n  - O operador da MX2100 pode aguardar que a rádio ligue novamente e atender pelo celular, ou pressionar **# 9** na console para atender.\n  - O enlace com a rádio é restabelecido.\n- **Linha telefônica fixa (POTS):**\n  - Se a chamada cair, solte o botão **ON-AIR** para iniciar ou receber a nova comunicação.\n  - Em caso de chamada recebida da rádio:\n    - Ouve-se o **RING** nos fones de ouvido.\n    - Atenda diretamente da console pressionando **ON-AIR**.\n\n---",
+      "title": "Si la comunicación se interrumpe...",
+      "level": 3
+    },
+    {
+      "hash": "29fc38ac7a037772cfaf0e5607a6ae564e26ece4840e6a04317e4aa47d197c0b",
+      "translation": "## Diagrama: transmissão via telefone celular Bluetooth\n\n<img\n  src=\"/images/mx2100/mx2100-diagrama.png\"\n  alt=\"Mx2100 Diagrama Pn\"\n  title=\"Mx2100 Diagrama Pn\"\n  className=\"mx-auto\"\n  style={{ width:\"65%\" }}\n/>\n\n- A console transmite para os Estúdios usando um **telefone celular emparelhado por Bluetooth**.\n- Como backup da transmissão, pode-se conectar uma **linha telefônica fixa (POTS)**.\n- O retorno dos Estúdios entra, por Bluetooth, diretamente na **mixagem de fones de ouvido**. O nível é ajustado pelo telefone.\n- É enviada ao ar a mixagem de até **três microfones** e **uma entrada de linha** (que permite conectar, por exemplo, um gravador portátil).\n\n<Warning>\n  A conexão da entrada de linha **anula o microfone interno (MIC-4)**.\n</Warning>",
+      "title": "Diagrama: transmisión vía celular Bluetooth",
+      "level": 2
+    }
+  ]
 }

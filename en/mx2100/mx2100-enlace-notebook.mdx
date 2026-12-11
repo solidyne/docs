@@ -11,7 +11,7 @@ translation:
   reviewed_at: "AAAAMMDD"
 ---
 
-## Case 1: Real-time remote mobile phone
+## Case 1: Full-duplex transmission with minimum delay
 
 <img
   src="/images/mx2100/mx2100-enlace-bluetooth.png"
@@ -23,42 +23,42 @@ translation:
 
 ### About Transmission
 
-- Communication with the radio station is established from a **USB-connected laptop** to the MX2100.
-- Alternatively, a **Bluetooth-connected tablet or smartphone** can be used.
-- The mobile device uses a communications application, for example **Skype®**, to communicate with the Studios.
-- Bluetooth or land line (POTS) connections to a mobile phone can be used as a **backup** for the Internet link.
+- Communication with the Studio is established from a **laptop connected via USB** to the MX2100.
+- The computer uses a VoIP communications application (Linphone, WhatsApp, Zoom, and similar) to communicate with the Studio.
+- As a **backup** to the Internet link, Bluetooth or land line (POTS) connections can be used.
 
 <Warning>
-  In the Studios, it is advisable for the operator **NOT to send background music in the return feed**. \
-  Only voices should be sent.\
-  In applications like Skype® the communication is *half-duplex*, and the music bed could cause interruptions in the mobile phone's audio.
+  In the Studio, it is advisable for the operator **NOT to send background music in the return feed to the MX2100**. <br />Only voices should be sent.<br />In VoIP applications, communication is often *half-duplex* or has priority-based attenuation mechanisms. The music bed could cause interruptions in the mobile unit's audio.
 </Warning>
 
 <Note>
-  If Bluetooth were to be used to communicate with the radio station in an emergency situation, the **MIC-4/LIN/Bluetooth** control must remain closed to avoid a feedback loop.\
-  The Bluetooth return feed goes directly into the headphone mix.
+  If Bluetooth were to be used to communicate with the Studio in an emergency situation, keep the MIC-4/LIN/Bluetooth knob closed, to prevent the Bluetooth audio (now the Studio return feed) from being mixed to PGM.
+
+  **Bluetooth is always mixed to headphones**, at a fixed level. The Bluetooth volume should be adjusted from the mobile phone.
+
+  Note that if USB is disconnected, the MIC-4/LIN/Bluetooth knob becomes MIC-4.
 </Note>
 
 ### About Studio Return
 
-- The mix generated in the console is sent via USB to the laptop, which transmits it to the Studios.
-- From the laptop, the Studio return enters the console via USB, directly into the **headphone mix**.
-- Connecting a microphone to the **MIC-3** input triggers the **USB return switching** to the headphone mix.
-- In headphones, the operator hears both the Studio return and the program mix (**MIC-1, MIC-2, MIC-3**).
+- The mix generated in the console is sent via USB to the computer, which transmits it to the Studios.
+- The computer receives the Studio return and sends it via USB to the MX2100.
+- **A microphone must be connected to the MIC-3 input** so that the USB return is sent directly to the headphone monitoring.
+- The USB return level in the MX2100 headphones is fixed. To adjust it, change the level from the computer.
+- In the headphones, the operator hears both the Studio return and the program mix (**MIC-1, MIC-2, MIC-3**).
 
 <Danger>
-  In a bidirectional communication with Studios via the Internet, a microphone must **ALWAYS be connected to the MIC-3 input**. This ensures the USB return is routed to the headphones.\
-  If a microphone is not connected to MIC-3:
+  In a bidirectional communication with Studios via the Internet, **ALWAYS connect the MIC-3 input**. This ensures the USB return is routed to the headphones.<br />If a microphone is not connected to MIC-3:
 
   - The Studio return will not be heard.
-  - The USB signal on the _MIC-3/USB_ control cannot be used, as it would send the Studio return on-air.
+  - The USB signal on the _MIC-3/USB_ control cannot be used, because it would send the Studio return on-air (feedback loop).
 </Danger>
 
 ---
 
-## Case 2: Unidirectional High-Quality Communication
+## Case 2: Unidirectional High-Quality Transmission
 
-The diagram shows a scenario where the portable console operates as a **remote studio**, transmitting to the Main Studios via a **high-quality audio streaming** link.
+The diagram shows a scenario where the portable console operates as a **remote studio**, transmitting to the Main Studios via a **high-quality audio stream**.
 
 <img
   src="/images/mx2100/mx2100-enlace-laptop.jpg"
@@ -70,17 +70,17 @@ The diagram shows a scenario where the portable console operates as a **remote s
 
 ### About Transmission
 
-- The console connects via **USB to a laptop with Internet access**.
-- Communication with the Studio is established from the Netbook:
+- The console connects via **USB to a computer with Internet access**.
+- Communication with the Studio is established from the computer:
   - Using **Solidyne Audicom®** to generate the streaming.
-  - Or any other compatible encoding software.
+  - Or any other compatible streaming software.
 
   <Note>
-    Skype® or other VoIP apps do not apply in this case, as they are only suitable for voice, while here **high-quality stereo audio** transmission is required.
+    VoIP applications do not apply in this case, as they are only for voice. This scenario requires transmitting high-quality stereo audio.
   </Note>
-- As a **backup**, the following can be used:
+- As a backup, you can use:
   - A wired mobile phone.
-  - Or a land line (POTS) connected to the console's RJ-11.
+  - Or a land line (POTS) connected to the console's RJ11 port.
 
 ### About Studio Return
 
@@ -107,11 +107,11 @@ The diagram shows a scenario where the portable console operates as a **remote s
 - A second MX2100 can also be linked via mobile phone.
 
 <Note>
-  When the console is connected via USB (to a computer or charger), the internal microphone **MIC-4 is disabled**, and the Bluetooth return appears in its place.\
-  This allows sending a phone call on-air when Bluetooth is not used to link the MX2100 with Studios (it is assumed the primary link is made by the computer).
+  When the console is connected via USB (to a computer or charger), the internal microphone **MIC-4 is deactivated**, and the Bluetooth return appears in its place.\
+  This allows sending a phone call on-air when Bluetooth is not being used to link the MX2100 with Studios (it is assumed the main link is handled by the computer).
 </Note>
 
 <Warning>
   The Bluetooth signal is always present in the headphone mix, at a fixed level.\
-  When sending Bluetooth on-air via the _MIC-4/LIN/Bluetooth_ control, the level must be adjusted while observing the console's VU meter.
+  When sending Bluetooth on-air using the _MIC-4/LIN/Bluetooth_ control, it must be adjusted by observing the console's VU meter.
 </Warning>
